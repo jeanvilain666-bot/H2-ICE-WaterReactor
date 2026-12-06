@@ -13,7 +13,7 @@ import urllib.request
 import urllib.error
 import uuid
 
-DEFAULT_TITLE = "1.6L Direct-Injection Hydrogen ICE + On-Board Al-H2O Reactor"
+DEFAULT_TITLE = "1.6L DI Hydrogen ICE + On-Board Al-H2O Reactor"
 DEFAULT_DESC = """Open-source, parametric 1.6 L Flat-4 Direct-Injection Hydrogen ICE + on-board 6 bar 316L Al-H2O hydrogen reactor & steam-recovery water-mist system (80 PBR parts, 1240x820x538 mm).
 
 Specs (Rev 2.0 Turbo):

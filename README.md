@@ -3,6 +3,7 @@
 [![License: MIT + CC BY 4.0](https://img.shields.io/badge/License-MIT%20%2B%20CC%20BY%204.0-brightgreen.svg)](LICENSE)
 [![FreeCAD 26.3](https://img.shields.io/badge/CAD-FreeCAD%2026.3%20%7C%20AP214%20STEP-blue)](H2_ICE_WaterReactor_Powertrain.FCStd)
 [![Blender 5.0](https://img.shields.io/badge/Render-Blender%205.0%20Cycles%20%7C%20GLB-orange)](H2_ICE_WaterReactor_Powertrain.glb)
+[![Sketchfab 3D](https://img.shields.io/badge/3D%20Viewer-Sketchfab%20Free%20Download-1CAAD9)](https://sketchfab.com/3d-models/16l-di-hydrogen-ice-on-board-al-h2o-reactor-f4c9f23543114e93a10bad17a248fd9f)
 [![Flow Audit](https://img.shields.io/badge/FluidPipeStudio%20Audit-0%20FAILs%20%2F%2019%20Segments-success)](https://github.com/jeanvilain666-bot/FluidPipeStudio)
 
 An open-source, fully parametric **1.6 L Horizontally-Opposed (Flat-4) Direct-Injection Hydrogen Internal Combustion Engine** integrated on a `1240 × 820 × 538 mm` test skid with an **on-board 6 bar 316L stainless Aluminum–Water (`Al–H₂O`) on-demand hydrogen generator**, **dual-source SAE J2600 350-bar external tank selector**, and **exhaust steam-recovery water-mist loop**.
@@ -45,7 +46,7 @@ This architecture **strictly obeys conservation of energy** — it is **not** a 
 | :--- | :--- | :--- |
 | **Complete 43-Page Manual** | [H2_ICE_WaterReactor_Complete_Manual.pdf](H2_ICE_WaterReactor_Complete_Manual.pdf) | Full thermodynamics, 7-subassembly breakdown, tolerances, assembly SOPs, coupled stress tests, Toyota Land Cruiser 79 swap roadmap, and **illustrated 147-part Appendix A catalog**. |
 | **Blender 5.0 Infographic** | [H2_ICE_WaterReactor_Infographic.png](H2_ICE_WaterReactor_Infographic.png) | `2400 × 1600` Cycles OptiX studio render with 3D-projected callouts & 4-step energy flow. |
-| **Interactive 3D Model (GLB)** | [H2_ICE_WaterReactor_Powertrain.glb](H2_ICE_WaterReactor_Powertrain.glb) | `3.94 MB` Draco-compressed glTF 2.0 with all 80 PBR parts (also uploaded free on Sketchfab). |
+| **Interactive 3D Model (GLB)** | [H2_ICE_WaterReactor_Powertrain.glb](H2_ICE_WaterReactor_Powertrain.glb) | `14.5 MB` pure glTF 2.0 with all 80 PBR parts — [Explore & Download Free on Sketchfab](https://sketchfab.com/3d-models/16l-di-hydrogen-ice-on-board-al-h2o-reactor-f4c9f23543114e93a10bad17a248fd9f). |
 | **Native Blender 5.0 Scene** | [H2_ICE_WaterReactor_Infographic.blend](H2_ICE_WaterReactor_Infographic.blend) | Full PBR studio scene with 7 subassembly collections, Cycles materials, lighting & camera. |
 | **FreeCAD 26.3 Master CAD** | [H2_ICE_WaterReactor_Powertrain.FCStd](H2_ICE_WaterReactor_Powertrain.FCStd) / [.step](H2_ICE_WaterReactor_Powertrain.step) | Parametric master assembly (`build_h2_ice_freecad.py`) + AP214 STEP export. |
 | **147 Separated Individual Parts** | `step_parts_individual/` + [separated_parts_catalog.json](separated_parts_catalog.json) | Every discrete physical part (`P-001`–`P-147`) as an individual `.step` + isolated thumbnail in `part_thumbnails/`. |
