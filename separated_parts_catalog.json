@@ -1,0 +1,3387 @@
+{
+  "total_separated_parts": 147,
+  "total_estimated_solid_mass_kg": 469.52,
+  "parts": [
+    {
+      "id": "P-001",
+      "name": "Subframe_RubberFoot_FrontRight",
+      "source_object": "Subframe_RubberFeet",
+      "subassembly": "_01_TestStand_Subframe",
+      "material_key": "rubber",
+      "material": "Neoprene / Shore 60A Elastomer",
+      "size_mm": [
+        68.0,
+        68.0,
+        24.0
+      ],
+      "bbox_center_mm": [
+        -580.0,
+        -375.0,
+        12.0
+      ],
+      "volume_cm3": 87.16,
+      "mass_kg": 0.105,
+      "step_file": "P-001_Subframe_RubberFoot_FrontRight.step",
+      "spec": "O68 x 24 mm 60A elastomer anti-vibration foot.",
+      "thumbnail": "part_thumbnails/P-001.png"
+    },
+    {
+      "id": "P-002",
+      "name": "Subframe_RubberFoot_FrontLeft",
+      "source_object": "Subframe_RubberFeet",
+      "subassembly": "_01_TestStand_Subframe",
+      "material_key": "rubber",
+      "material": "Neoprene / Shore 60A Elastomer",
+      "size_mm": [
+        68.0,
+        68.0,
+        24.0
+      ],
+      "bbox_center_mm": [
+        -580.0,
+        375.0,
+        12.0
+      ],
+      "volume_cm3": 87.16,
+      "mass_kg": 0.105,
+      "step_file": "P-002_Subframe_RubberFoot_FrontLeft.step",
+      "spec": "O68 x 24 mm 60A elastomer anti-vibration foot.",
+      "thumbnail": "part_thumbnails/P-002.png"
+    },
+    {
+      "id": "P-003",
+      "name": "Subframe_RubberFoot_MidRight",
+      "source_object": "Subframe_RubberFeet",
+      "subassembly": "_01_TestStand_Subframe",
+      "material_key": "rubber",
+      "material": "Neoprene / Shore 60A Elastomer",
+      "size_mm": [
+        68.0,
+        68.0,
+        24.0
+      ],
+      "bbox_center_mm": [
+        0.0,
+        -375.0,
+        12.0
+      ],
+      "volume_cm3": 87.16,
+      "mass_kg": 0.105,
+      "step_file": "P-003_Subframe_RubberFoot_MidRight.step",
+      "spec": "O68 x 24 mm 60A elastomer anti-vibration foot.",
+      "thumbnail": "part_thumbnails/P-003.png"
+    },
+    {
+      "id": "P-004",
+      "name": "Subframe_RubberFoot_MidLeft",
+      "source_object": "Subframe_RubberFeet",
+      "subassembly": "_01_TestStand_Subframe",
+      "material_key": "rubber",
+      "material": "Neoprene / Shore 60A Elastomer",
+      "size_mm": [
+        68.0,
+        68.0,
+        24.0
+      ],
+      "bbox_center_mm": [
+        0.0,
+        375.0,
+        12.0
+      ],
+      "volume_cm3": 87.16,
+      "mass_kg": 0.105,
+      "step_file": "P-004_Subframe_RubberFoot_MidLeft.step",
+      "spec": "O68 x 24 mm 60A elastomer anti-vibration foot.",
+      "thumbnail": "part_thumbnails/P-004.png"
+    },
+    {
+      "id": "P-005",
+      "name": "Subframe_RubberFoot_RearRight",
+      "source_object": "Subframe_RubberFeet",
+      "subassembly": "_01_TestStand_Subframe",
+      "material_key": "rubber",
+      "material": "Neoprene / Shore 60A Elastomer",
+      "size_mm": [
+        68.0,
+        68.0,
+        24.0
+      ],
+      "bbox_center_mm": [
+        580.0,
+        -375.0,
+        12.0
+      ],
+      "volume_cm3": 87.16,
+      "mass_kg": 0.105,
+      "step_file": "P-005_Subframe_RubberFoot_RearRight.step",
+      "spec": "O68 x 24 mm 60A elastomer anti-vibration foot.",
+      "thumbnail": "part_thumbnails/P-005.png"
+    },
+    {
+      "id": "P-006",
+      "name": "Subframe_RubberFoot_RearLeft",
+      "source_object": "Subframe_RubberFeet",
+      "subassembly": "_01_TestStand_Subframe",
+      "material_key": "rubber",
+      "material": "Neoprene / Shore 60A Elastomer",
+      "size_mm": [
+        68.0,
+        68.0,
+        24.0
+      ],
+      "bbox_center_mm": [
+        580.0,
+        375.0,
+        12.0
+      ],
+      "volume_cm3": 87.16,
+      "mass_kg": 0.105,
+      "step_file": "P-006_Subframe_RubberFoot_RearLeft.step",
+      "spec": "O68 x 24 mm 60A elastomer anti-vibration foot.",
+      "thumbnail": "part_thumbnails/P-006.png"
+    },
+    {
+      "id": "P-007",
+      "name": "Subframe_SteelChassis",
+      "source_object": "Subframe_SteelChassis",
+      "subassembly": "_01_TestStand_Subframe",
+      "material_key": "frame_steel",
+      "material": "ASTM A36 Structural Steel",
+      "size_mm": [
+        1240.0,
+        820.0,
+        50.0
+      ],
+      "bbox_center_mm": [
+        0.0,
+        0.0,
+        49.0
+      ],
+      "volume_cm3": 17952.0,
+      "mass_kg": 140.923,
+      "step_file": "P-007_Subframe_SteelChassis.step",
+      "spec": "50x50x3 mm welded perimeter + 5 cross-members + 4 sub-rails; datum rail Z=74 mm.",
+      "thumbnail": "part_thumbnails/P-007.png"
+    },
+    {
+      "id": "P-008",
+      "name": "Subframe_EngineDeck",
+      "source_object": "Subframe_EngineDeck",
+      "subassembly": "_01_TestStand_Subframe",
+      "material_key": "frame_steel",
+      "material": "ASTM A36 Structural Steel",
+      "size_mm": [
+        640.0,
+        680.0,
+        6.0
+      ],
+      "bbox_center_mm": [
+        -260.0,
+        0.0,
+        77.0
+      ],
+      "volume_cm3": 2611.2,
+      "mass_kg": 20.498,
+      "step_file": "P-008_Subframe_EngineDeck.step",
+      "spec": "6 mm laser-cut drip containment plate beneath engine bay (640x680 mm).",
+      "thumbnail": "part_thumbnails/P-008.png"
+    },
+    {
+      "id": "P-009",
+      "name": "Subframe_ReactorDeck",
+      "source_object": "Subframe_ReactorDeck",
+      "subassembly": "_01_TestStand_Subframe",
+      "material_key": "stainless_316",
+      "material": "316L Austenitic Stainless Steel",
+      "size_mm": [
+        445.0,
+        710.0,
+        6.0
+      ],
+      "bbox_center_mm": [
+        372.0,
+        0.0,
+        77.0
+      ],
+      "volume_cm3": 1895.7,
+      "mass_kg": 15.147,
+      "step_file": "P-009_Subframe_ReactorDeck.step",
+      "spec": "6 mm 316L stainless spill/slurry containment deck (445x710 mm).",
+      "thumbnail": "part_thumbnails/P-009.png"
+    },
+    {
+      "id": "P-010",
+      "name": "Engine_MountBracket_FrontRight",
+      "source_object": "Engine_MountBrackets",
+      "subassembly": "_01_TestStand_Subframe",
+      "material_key": "frame_steel",
+      "material": "ASTM A36 Structural Steel",
+      "size_mm": [
+        36.0,
+        36.0,
+        72.0
+      ],
+      "bbox_center_mm": [
+        -335.0,
+        -125.0,
+        116.0
+      ],
+      "volume_cm3": 93.31,
+      "mass_kg": 0.732,
+      "step_file": "P-010_Engine_MountBracket_FrontRight.step",
+      "spec": "36x36x72 mm ASTM A36 steel mounting pedestal.",
+      "thumbnail": "part_thumbnails/P-010.png"
+    },
+    {
+      "id": "P-011",
+      "name": "Engine_MountBracket_FrontLeft",
+      "source_object": "Engine_MountBrackets",
+      "subassembly": "_01_TestStand_Subframe",
+      "material_key": "frame_steel",
+      "material": "ASTM A36 Structural Steel",
+      "size_mm": [
+        36.0,
+        36.0,
+        72.0
+      ],
+      "bbox_center_mm": [
+        -335.0,
+        125.0,
+        116.0
+      ],
+      "volume_cm3": 93.31,
+      "mass_kg": 0.732,
+      "step_file": "P-011_Engine_MountBracket_FrontLeft.step",
+      "spec": "36x36x72 mm ASTM A36 steel mounting pedestal.",
+      "thumbnail": "part_thumbnails/P-011.png"
+    },
+    {
+      "id": "P-012",
+      "name": "Engine_MountBracket_RearRight",
+      "source_object": "Engine_MountBrackets",
+      "subassembly": "_01_TestStand_Subframe",
+      "material_key": "frame_steel",
+      "material": "ASTM A36 Structural Steel",
+      "size_mm": [
+        36.0,
+        36.0,
+        72.0
+      ],
+      "bbox_center_mm": [
+        -65.0,
+        -125.0,
+        116.0
+      ],
+      "volume_cm3": 93.31,
+      "mass_kg": 0.732,
+      "step_file": "P-012_Engine_MountBracket_RearRight.step",
+      "spec": "36x36x72 mm ASTM A36 steel mounting pedestal.",
+      "thumbnail": "part_thumbnails/P-012.png"
+    },
+    {
+      "id": "P-013",
+      "name": "Engine_MountBracket_RearLeft",
+      "source_object": "Engine_MountBrackets",
+      "subassembly": "_01_TestStand_Subframe",
+      "material_key": "frame_steel",
+      "material": "ASTM A36 Structural Steel",
+      "size_mm": [
+        36.0,
+        36.0,
+        72.0
+      ],
+      "bbox_center_mm": [
+        -65.0,
+        125.0,
+        116.0
+      ],
+      "volume_cm3": 93.31,
+      "mass_kg": 0.732,
+      "step_file": "P-013_Engine_MountBracket_RearLeft.step",
+      "spec": "36x36x72 mm ASTM A36 steel mounting pedestal.",
+      "thumbnail": "part_thumbnails/P-013.png"
+    },
+    {
+      "id": "P-014",
+      "name": "Engine_RubberMount_FrontRight",
+      "source_object": "Engine_RubberMounts",
+      "subassembly": "_01_TestStand_Subframe",
+      "material_key": "rubber",
+      "material": "Neoprene / Shore 60A Elastomer",
+      "size_mm": [
+        44.0,
+        44.0,
+        22.0
+      ],
+      "bbox_center_mm": [
+        -335.0,
+        -125.0,
+        163.0
+      ],
+      "volume_cm3": 33.45,
+      "mass_kg": 0.04,
+      "step_file": "P-014_Engine_RubberMount_FrontRight.step",
+      "spec": "O44 x 22 mm neoprene vibration-isolating mount bushing.",
+      "thumbnail": "part_thumbnails/P-014.png"
+    },
+    {
+      "id": "P-015",
+      "name": "Engine_RubberMount_FrontLeft",
+      "source_object": "Engine_RubberMounts",
+      "subassembly": "_01_TestStand_Subframe",
+      "material_key": "rubber",
+      "material": "Neoprene / Shore 60A Elastomer",
+      "size_mm": [
+        44.0,
+        44.0,
+        22.0
+      ],
+      "bbox_center_mm": [
+        -335.0,
+        125.0,
+        163.0
+      ],
+      "volume_cm3": 33.45,
+      "mass_kg": 0.04,
+      "step_file": "P-015_Engine_RubberMount_FrontLeft.step",
+      "spec": "O44 x 22 mm neoprene vibration-isolating mount bushing.",
+      "thumbnail": "part_thumbnails/P-015.png"
+    },
+    {
+      "id": "P-016",
+      "name": "Engine_RubberMount_RearRight",
+      "source_object": "Engine_RubberMounts",
+      "subassembly": "_01_TestStand_Subframe",
+      "material_key": "rubber",
+      "material": "Neoprene / Shore 60A Elastomer",
+      "size_mm": [
+        44.0,
+        44.0,
+        22.0
+      ],
+      "bbox_center_mm": [
+        -65.0,
+        -125.0,
+        163.0
+      ],
+      "volume_cm3": 33.45,
+      "mass_kg": 0.04,
+      "step_file": "P-016_Engine_RubberMount_RearRight.step",
+      "spec": "O44 x 22 mm neoprene vibration-isolating mount bushing.",
+      "thumbnail": "part_thumbnails/P-016.png"
+    },
+    {
+      "id": "P-017",
+      "name": "Engine_RubberMount_RearLeft",
+      "source_object": "Engine_RubberMounts",
+      "subassembly": "_01_TestStand_Subframe",
+      "material_key": "rubber",
+      "material": "Neoprene / Shore 60A Elastomer",
+      "size_mm": [
+        44.0,
+        44.0,
+        22.0
+      ],
+      "bbox_center_mm": [
+        -65.0,
+        125.0,
+        163.0
+      ],
+      "volume_cm3": 33.45,
+      "mass_kg": 0.04,
+      "step_file": "P-017_Engine_RubberMount_RearLeft.step",
+      "spec": "O44 x 22 mm neoprene vibration-isolating mount bushing.",
+      "thumbnail": "part_thumbnails/P-017.png"
+    },
+    {
+      "id": "P-018",
+      "name": "Thermal_Safety_Bulkhead",
+      "source_object": "Thermal_Safety_Bulkhead",
+      "subassembly": "_01_TestStand_Subframe",
+      "material_key": "stainless_316",
+      "material": "316L Austenitic Stainless Steel",
+      "size_mm": [
+        8.0,
+        740.0,
+        290.0
+      ],
+      "bbox_center_mm": [
+        112.0,
+        0.0,
+        225.0
+      ],
+      "volume_cm3": 1683.73,
+      "mass_kg": 13.453,
+      "step_file": "P-018_Thermal_Safety_Bulkhead.step",
+      "spec": "8 mm 316L firewall plate separating hot engine bay from reactor; H2/mist/exhaust grommets.",
+      "thumbnail": "part_thumbnails/P-018.png"
+    },
+    {
+      "id": "P-019",
+      "name": "Thermal_Grommet_H2_Line",
+      "source_object": "Thermal_Bulkhead_Grommets",
+      "subassembly": "_01_TestStand_Subframe",
+      "material_key": "rubber",
+      "material": "Neoprene / Shore 60A Elastomer",
+      "size_mm": [
+        14.0,
+        45.0,
+        45.0
+      ],
+      "bbox_center_mm": [
+        112.0,
+        -104.0,
+        320.0
+      ],
+      "volume_cm3": 18.7,
+      "mass_kg": 0.022,
+      "step_file": "P-019_Thermal_Grommet_H2_Line.step",
+      "spec": "OD 45 mm / ID 18 mm elastomer sealing grommet for H2 Booster-to-Buffer line.",
+      "thumbnail": "part_thumbnails/P-019.png"
+    },
+    {
+      "id": "P-020",
+      "name": "Thermal_Grommet_WaterMist",
+      "source_object": "Thermal_Bulkhead_Grommets",
+      "subassembly": "_01_TestStand_Subframe",
+      "material_key": "rubber",
+      "material": "Neoprene / Shore 60A Elastomer",
+      "size_mm": [
+        14.0,
+        33.0,
+        33.0
+      ],
+      "bbox_center_mm": [
+        112.0,
+        -325.0,
+        290.0
+      ],
+      "volume_cm3": 10.12,
+      "mass_kg": 0.012,
+      "step_file": "P-020_Thermal_Grommet_WaterMist.step",
+      "spec": "OD 33 mm / ID 13 mm elastomer sealing grommet for isolated distilled mist line.",
+      "thumbnail": "part_thumbnails/P-020.png"
+    },
+    {
+      "id": "P-021",
+      "name": "Thermal_Grommet_Exhaust",
+      "source_object": "Thermal_Bulkhead_Grommets",
+      "subassembly": "_01_TestStand_Subframe",
+      "material_key": "rubber",
+      "material": "Neoprene / Shore 60A Elastomer",
+      "size_mm": [
+        14.0,
+        49.0,
+        49.0
+      ],
+      "bbox_center_mm": [
+        112.0,
+        340.0,
+        138.0
+      ],
+      "volume_cm3": 9.68,
+      "mass_kg": 0.012,
+      "step_file": "P-021_Thermal_Grommet_Exhaust.step",
+      "spec": "OD 49 mm / ID 39 mm high-temp elastomer collar around rear exhaust tailpipe.",
+      "thumbnail": "part_thumbnails/P-021.png"
+    },
+    {
+      "id": "P-022",
+      "name": "Crankcase_CastAlu",
+      "source_object": "Crankcase_CastAlu",
+      "subassembly": "_02_Flat4_EngineBlock_And_Crankcase",
+      "material_key": "cast_alu",
+      "material": "356-T6 Cast Aluminum",
+      "size_mm": [
+        396.0,
+        284.0,
+        251.8
+      ],
+      "bbox_center_mm": [
+        -187.0,
+        0.0,
+        233.9
+      ],
+      "volume_cm3": 8581.46,
+      "mass_kg": 22.998,
+      "step_file": "P-022_Crankcase_CastAlu.step",
+      "spec": "Horizontally-split 1.585 L flat-4 case, O132 main tunnel, O284 bellhousing, 12 seam flange bosses.",
+      "thumbnail": "part_thumbnails/P-022.png"
+    },
+    {
+      "id": "P-023",
+      "name": "OilSump_FinnedAlu",
+      "source_object": "OilSump_FinnedAlu",
+      "subassembly": "_02_Flat4_EngineBlock_And_Crankcase",
+      "material_key": "cast_alu",
+      "material": "356-T6 Cast Aluminum",
+      "size_mm": [
+        350.0,
+        198.0,
+        55.0
+      ],
+      "bbox_center_mm": [
+        -195.0,
+        0.0,
+        140.5
+      ],
+      "volume_cm3": 3681.72,
+      "mass_kg": 9.867,
+      "step_file": "P-023_OilSump_FinnedAlu.step",
+      "spec": "Deep wet-sump pan + 14 bottom cooling fins (~3.8 L oil capacity, 15W-50 H2-ICE synthetic).",
+      "thumbnail": "part_thumbnails/P-023.png"
+    },
+    {
+      "id": "P-024",
+      "name": "Cyl1_Barrel_Cutaway",
+      "source_object": "Cyl1_Barrel_Cutaway",
+      "subassembly": "_02_Flat4_EngineBlock_And_Crankcase",
+      "material_key": "machined_alu",
+      "material": "6061-T6 / 4032-T6 Billet Alu",
+      "size_mm": [
+        127.7,
+        128.0,
+        126.9
+      ],
+      "bbox_center_mm": [
+        -304.9,
+        -169.0,
+        249.4
+      ],
+      "volume_cm3": 337.68,
+      "mass_kg": 0.912,
+      "step_file": "P-024_Cyl1_Barrel_Cutaway.step",
+      "spec": "O85.50 mm Nikasil bore x O104 OD x 128 mm L, 9 radial fins; front-upper cutaway.",
+      "thumbnail": "part_thumbnails/P-024.png"
+    },
+    {
+      "id": "P-025",
+      "name": "Cyl1_Cutaway_Highlight",
+      "source_object": "Cyl1_Cutaway_Highlight",
+      "subassembly": "_02_Flat4_EngineBlock_And_Crankcase",
+      "material_key": "cutaway_red",
+      "material": "Section Highlight Coating",
+      "size_mm": [
+        5.0,
+        126.0,
+        10.0
+      ],
+      "bbox_center_mm": [
+        -290.5,
+        -169.0,
+        299.0
+      ],
+      "volume_cm3": 6.3,
+      "mass_kg": 0.017,
+      "step_file": "P-025_Cyl1_Cutaway_Highlight.step",
+      "spec": "Section-plane reference trim rim along Cyl 1 upper cut face.",
+      "thumbnail": "part_thumbnails/P-025.png"
+    },
+    {
+      "id": "P-026",
+      "name": "Cyl2_Barrel",
+      "source_object": "Cyl2_Barrel",
+      "subassembly": "_02_Flat4_EngineBlock_And_Crankcase",
+      "material_key": "machined_alu",
+      "material": "6061-T6 / 4032-T6 Billet Alu",
+      "size_mm": [
+        128.0,
+        128.0,
+        128.0
+      ],
+      "bbox_center_mm": [
+        -155.0,
+        -169.0,
+        250.0
+      ],
+      "volume_cm3": 494.12,
+      "mass_kg": 1.334,
+      "step_file": "P-026_Cyl2_Barrel.step",
+      "spec": "O85.50 mm Nikasil bore x 128 mm L finned barrel (Rear-Right bank, X=-155).",
+      "thumbnail": "part_thumbnails/P-026.png"
+    },
+    {
+      "id": "P-027",
+      "name": "Cyl3_Barrel",
+      "source_object": "Cyl3_Barrel",
+      "subassembly": "_02_Flat4_EngineBlock_And_Crankcase",
+      "material_key": "machined_alu",
+      "material": "6061-T6 / 4032-T6 Billet Alu",
+      "size_mm": [
+        128.0,
+        128.0,
+        128.0
+      ],
+      "bbox_center_mm": [
+        -255.0,
+        169.0,
+        250.0
+      ],
+      "volume_cm3": 494.12,
+      "mass_kg": 1.334,
+      "step_file": "P-027_Cyl3_Barrel.step",
+      "spec": "O85.50 mm Nikasil bore x 128 mm L finned barrel (Front-Left bank, X=-255).",
+      "thumbnail": "part_thumbnails/P-027.png"
+    },
+    {
+      "id": "P-028",
+      "name": "Cyl4_Barrel",
+      "source_object": "Cyl4_Barrel",
+      "subassembly": "_02_Flat4_EngineBlock_And_Crankcase",
+      "material_key": "machined_alu",
+      "material": "6061-T6 / 4032-T6 Billet Alu",
+      "size_mm": [
+        128.0,
+        128.0,
+        128.0
+      ],
+      "bbox_center_mm": [
+        -105.0,
+        169.0,
+        250.0
+      ],
+      "volume_cm3": 494.12,
+      "mass_kg": 1.334,
+      "step_file": "P-028_Cyl4_Barrel.step",
+      "spec": "O85.50 mm Nikasil bore x 128 mm L finned barrel (Rear-Left bank, X=-105).",
+      "thumbnail": "part_thumbnails/P-028.png"
+    },
+    {
+      "id": "P-029",
+      "name": "Crankshaft_ForgedSteel",
+      "source_object": "Crankshaft_ForgedSteel",
+      "subassembly": "_03_Rotating_Assembly_Crank_Pistons",
+      "material_key": "forged_steel",
+      "material": "4340 Forged Chromoly Steel",
+      "size_mm": [
+        480.0,
+        120.0,
+        64.0
+      ],
+      "bbox_center_mm": [
+        -195.0,
+        0.0,
+        250.0
+      ],
+      "volume_cm3": 1439.68,
+      "mass_kg": 11.301,
+      "step_file": "P-029_Crankshaft_ForgedSteel.step",
+      "spec": "180-deg flat-4 4-throw crank (34.5 mm throw = 69 mm stroke), O44 mains, O40 pins, 8 webs.",
+      "thumbnail": "part_thumbnails/P-029.png"
+    },
+    {
+      "id": "P-030",
+      "name": "Flywheel_ToothedIron",
+      "source_object": "Flywheel_ToothedIron",
+      "subassembly": "_03_Rotating_Assembly_Crank_Pistons",
+      "material_key": "flywheel_iron",
+      "material": "GGG-50 Nodular Ductile Iron",
+      "size_mm": [
+        34.0,
+        271.0,
+        271.0
+      ],
+      "bbox_center_mm": [
+        29.0,
+        0.0,
+        250.0
+      ],
+      "volume_cm3": 1144.01,
+      "mass_kg": 8.122,
+      "step_file": "P-030_Flywheel_ToothedIron.step",
+      "spec": "O260 x 24 mm inertia flywheel, 36 starter ring teeth, 6 lightening bores.",
+      "thumbnail": "part_thumbnails/P-030.png"
+    },
+    {
+      "id": "P-031",
+      "name": "Front_CrankPulley",
+      "source_object": "Front_CrankPulley",
+      "subassembly": "_03_Rotating_Assembly_Crank_Pistons",
+      "material_key": "anodized_blue",
+      "material": "6061-T6 Anodized Alu (Mist/H2O)",
+      "size_mm": [
+        34.0,
+        124.0,
+        124.0
+      ],
+      "bbox_center_mm": [
+        -415.0,
+        0.0,
+        250.0
+      ],
+      "volume_cm3": 291.74,
+      "mass_kg": 0.788,
+      "step_file": "P-031_Front_CrankPulley.step",
+      "spec": "O124 x 34 mm front harmonic balancer & accessory drive pulley.",
+      "thumbnail": "part_thumbnails/P-031.png"
+    },
+    {
+      "id": "P-032",
+      "name": "Piston_Cyl1_Cutaway",
+      "source_object": "Piston_Cyl1_Cutaway",
+      "subassembly": "_03_Rotating_Assembly_Crank_Pistons",
+      "material_key": "machined_alu",
+      "material": "6061-T6 / 4032-T6 Billet Alu",
+      "size_mm": [
+        84.8,
+        52.0,
+        84.8
+      ],
+      "bbox_center_mm": [
+        -305.0,
+        -174.5,
+        250.0
+      ],
+      "volume_cm3": 277.74,
+      "mass_kg": 0.75,
+      "step_file": "P-032_Piston_Cyl1_Cutaway.step",
+      "spec": "O84.8 mm forged 4032-T6 piston, 12.0:1 bowl, O21x64 mm steel wrist pin (live cutaway).",
+      "thumbnail": "part_thumbnails/P-032.png"
+    },
+    {
+      "id": "P-033",
+      "name": "PistonRing_Cyl1_Top",
+      "source_object": "PistonRings_Cyl1_Cutaway",
+      "subassembly": "_03_Rotating_Assembly_Crank_Pistons",
+      "material_key": "brass",
+      "material": "C36000 Free-Machining Brass",
+      "size_mm": [
+        85.1,
+        1.8,
+        85.1
+      ],
+      "bbox_center_mm": [
+        -305.0,
+        -195.4,
+        250.0
+      ],
+      "volume_cm3": 1.28,
+      "mass_kg": 0.011,
+      "step_file": "P-033_PistonRing_Cyl1_Top.step",
+      "spec": "Top nitrided compression ring (O85.5 mm bore, 0.35 mm installed end gap).",
+      "thumbnail": "part_thumbnails/P-033.png"
+    },
+    {
+      "id": "P-034",
+      "name": "PistonRing_Cyl1_Second",
+      "source_object": "PistonRings_Cyl1_Cutaway",
+      "subassembly": "_03_Rotating_Assembly_Crank_Pistons",
+      "material_key": "brass",
+      "material": "C36000 Free-Machining Brass",
+      "size_mm": [
+        85.1,
+        1.8,
+        85.1
+      ],
+      "bbox_center_mm": [
+        -305.0,
+        -189.9,
+        250.0
+      ],
+      "volume_cm3": 1.28,
+      "mass_kg": 0.011,
+      "step_file": "P-034_PistonRing_Cyl1_Second.step",
+      "spec": "Second scraper compression ring (0.45 mm end gap, 120-deg staggered).",
+      "thumbnail": "part_thumbnails/P-034.png"
+    },
+    {
+      "id": "P-035",
+      "name": "PistonRing_Cyl1_Oil",
+      "source_object": "PistonRings_Cyl1_Cutaway",
+      "subassembly": "_03_Rotating_Assembly_Crank_Pistons",
+      "material_key": "brass",
+      "material": "C36000 Free-Machining Brass",
+      "size_mm": [
+        85.1,
+        1.8,
+        85.1
+      ],
+      "bbox_center_mm": [
+        -305.0,
+        -184.4,
+        250.0
+      ],
+      "volume_cm3": 1.28,
+      "mass_kg": 0.011,
+      "step_file": "P-035_PistonRing_Cyl1_Oil.step",
+      "spec": "Bottom oil-control ring regulating cylinder wall film (zero oil knock).",
+      "thumbnail": "part_thumbnails/P-035.png"
+    },
+    {
+      "id": "P-036",
+      "name": "ConRod_Cyl1_Cutaway",
+      "source_object": "ConRod_Cyl1_Cutaway",
+      "subassembly": "_03_Rotating_Assembly_Crank_Pistons",
+      "material_key": "forged_steel",
+      "material": "4340 Forged Chromoly Steel",
+      "size_mm": [
+        24.0,
+        182.0,
+        60.0
+      ],
+      "bbox_center_mm": [
+        -305.0,
+        -95.5,
+        250.0
+      ],
+      "volume_cm3": 70.2,
+      "mass_kg": 0.551,
+      "step_file": "P-036_ConRod_Cyl1_Cutaway.step",
+      "spec": "136.0 mm center-to-center forged 4340 H-beam rod (R/S ratio = 1.97).",
+      "thumbnail": "part_thumbnails/P-036.png"
+    },
+    {
+      "id": "P-037",
+      "name": "Piston_Cyl2",
+      "source_object": "Pistons_Cyl234",
+      "subassembly": "_03_Rotating_Assembly_Crank_Pistons",
+      "material_key": "machined_alu",
+      "material": "6061-T6 / 4032-T6 Billet Alu",
+      "size_mm": [
+        84.8,
+        52.0,
+        84.8
+      ],
+      "bbox_center_mm": [
+        -155.0,
+        -105.5,
+        250.0
+      ],
+      "volume_cm3": 277.74,
+      "mass_kg": 0.75,
+      "step_file": "P-037_Piston_Cyl2.step",
+      "spec": "O84.8 mm 4032-T6 forged high-CR (12:1) piston & steel wrist pin (Cyl2).",
+      "thumbnail": "part_thumbnails/P-037.png"
+    },
+    {
+      "id": "P-038",
+      "name": "Piston_Cyl3",
+      "source_object": "Pistons_Cyl234",
+      "subassembly": "_03_Rotating_Assembly_Crank_Pistons",
+      "material_key": "machined_alu",
+      "material": "6061-T6 / 4032-T6 Billet Alu",
+      "size_mm": [
+        84.8,
+        52.0,
+        84.8
+      ],
+      "bbox_center_mm": [
+        -255.0,
+        174.5,
+        250.0
+      ],
+      "volume_cm3": 277.74,
+      "mass_kg": 0.75,
+      "step_file": "P-038_Piston_Cyl3.step",
+      "spec": "O84.8 mm 4032-T6 forged high-CR (12:1) piston & steel wrist pin (Cyl3).",
+      "thumbnail": "part_thumbnails/P-038.png"
+    },
+    {
+      "id": "P-039",
+      "name": "Piston_Cyl4",
+      "source_object": "Pistons_Cyl234",
+      "subassembly": "_03_Rotating_Assembly_Crank_Pistons",
+      "material_key": "machined_alu",
+      "material": "6061-T6 / 4032-T6 Billet Alu",
+      "size_mm": [
+        84.8,
+        52.0,
+        84.8
+      ],
+      "bbox_center_mm": [
+        -105.0,
+        105.5,
+        250.0
+      ],
+      "volume_cm3": 277.74,
+      "mass_kg": 0.75,
+      "step_file": "P-039_Piston_Cyl4.step",
+      "spec": "O84.8 mm 4032-T6 forged high-CR (12:1) piston & steel wrist pin (Cyl4).",
+      "thumbnail": "part_thumbnails/P-039.png"
+    },
+    {
+      "id": "P-040",
+      "name": "ConRod_Cyl2",
+      "source_object": "ConRods_Cyl234",
+      "subassembly": "_03_Rotating_Assembly_Crank_Pistons",
+      "material_key": "forged_steel",
+      "material": "4340 Forged Chromoly Steel",
+      "size_mm": [
+        24.0,
+        182.0,
+        60.0
+      ],
+      "bbox_center_mm": [
+        -155.0,
+        -26.5,
+        250.0
+      ],
+      "volume_cm3": 70.2,
+      "mass_kg": 0.551,
+      "step_file": "P-040_ConRod_Cyl2.step",
+      "spec": "136.0 mm forged 4340 H-beam connecting rod (Cyl2).",
+      "thumbnail": "part_thumbnails/P-040.png"
+    },
+    {
+      "id": "P-041",
+      "name": "ConRod_Cyl3",
+      "source_object": "ConRods_Cyl234",
+      "subassembly": "_03_Rotating_Assembly_Crank_Pistons",
+      "material_key": "forged_steel",
+      "material": "4340 Forged Chromoly Steel",
+      "size_mm": [
+        24.0,
+        182.0,
+        60.0
+      ],
+      "bbox_center_mm": [
+        -255.0,
+        95.5,
+        250.0
+      ],
+      "volume_cm3": 70.2,
+      "mass_kg": 0.551,
+      "step_file": "P-041_ConRod_Cyl3.step",
+      "spec": "136.0 mm forged 4340 H-beam connecting rod (Cyl3).",
+      "thumbnail": "part_thumbnails/P-041.png"
+    },
+    {
+      "id": "P-042",
+      "name": "ConRod_Cyl4",
+      "source_object": "ConRods_Cyl234",
+      "subassembly": "_03_Rotating_Assembly_Crank_Pistons",
+      "material_key": "forged_steel",
+      "material": "4340 Forged Chromoly Steel",
+      "size_mm": [
+        24.0,
+        182.0,
+        60.0
+      ],
+      "bbox_center_mm": [
+        -105.0,
+        26.5,
+        250.0
+      ],
+      "volume_cm3": 70.2,
+      "mass_kg": 0.551,
+      "step_file": "P-042_ConRod_Cyl4.step",
+      "spec": "136.0 mm forged 4340 H-beam connecting rod (Cyl4).",
+      "thumbnail": "part_thumbnails/P-042.png"
+    },
+    {
+      "id": "P-043",
+      "name": "CylinderHead_Right_Cutaway",
+      "source_object": "CylinderHead_Right_Cutaway",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "cast_alu",
+      "material": "356-T6 Cast Aluminum",
+      "size_mm": [
+        290.0,
+        88.0,
+        140.0
+      ],
+      "bbox_center_mm": [
+        -230.0,
+        -261.0,
+        250.0
+      ],
+      "volume_cm3": 1902.78,
+      "mass_kg": 5.099,
+      "step_file": "P-043_CylinderHead_Right_Cutaway.step",
+      "spec": "Right-bank 2-cyl pent-roof head (Cyl 1 cutaway pocket exposing valves & DI ports).",
+      "thumbnail": "part_thumbnails/P-043.png"
+    },
+    {
+      "id": "P-044",
+      "name": "ValveCover_Right_Cyl2",
+      "source_object": "ValveCover_Right_Cyl2",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "anodized_red",
+      "material": "6061-T6 Anodized Alu (Cover/QD)",
+      "size_mm": [
+        148.0,
+        34.0,
+        124.0
+      ],
+      "bbox_center_mm": [
+        -158.0,
+        -322.0,
+        250.0
+      ],
+      "volume_cm3": 616.25,
+      "mass_kg": 1.664,
+      "step_file": "P-044_ValveCover_Right_Cyl2.step",
+      "spec": "Anodized Cyl 2 rocker cover w/ O17 mm spark-plug well bore.",
+      "thumbnail": "part_thumbnails/P-044.png"
+    },
+    {
+      "id": "P-045",
+      "name": "CylinderHead_Left",
+      "source_object": "CylinderHead_Left",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "cast_alu",
+      "material": "356-T6 Cast Aluminum",
+      "size_mm": [
+        290.0,
+        72.0,
+        140.0
+      ],
+      "bbox_center_mm": [
+        -180.0,
+        269.0,
+        250.0
+      ],
+      "volume_cm3": 2844.9,
+      "mass_kg": 7.624,
+      "step_file": "P-045_CylinderHead_Left.step",
+      "spec": "Left-bank 2-cyl pent-roof head (Cyl 3 & 4) w/ cooling fin slots.",
+      "thumbnail": "part_thumbnails/P-045.png"
+    },
+    {
+      "id": "P-046",
+      "name": "ValveCover_Left",
+      "source_object": "ValveCover_Left",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "anodized_red",
+      "material": "6061-T6 Anodized Alu (Cover/QD)",
+      "size_mm": [
+        286.0,
+        34.0,
+        124.0
+      ],
+      "bbox_center_mm": [
+        -180.0,
+        322.0,
+        250.0
+      ],
+      "volume_cm3": 1190.34,
+      "mass_kg": 3.214,
+      "step_file": "P-046_ValveCover_Left.step",
+      "spec": "Full left-bank rocker cover w/ 2x O17 mm spark-plug well bores.",
+      "thumbnail": "part_thumbnails/P-046.png"
+    },
+    {
+      "id": "P-047",
+      "name": "IntakeValve_Cyl1",
+      "source_object": "IntakeValve_Cyl1",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "stainless_316",
+      "material": "316L Austenitic Stainless Steel",
+      "size_mm": [
+        33.0,
+        58.0,
+        33.0
+      ],
+      "bbox_center_mm": [
+        -275.0,
+        -273.0,
+        262.0
+      ],
+      "volume_cm3": 14.66,
+      "mass_kg": 0.117,
+      "step_file": "P-047_IntakeValve_Cyl1.step",
+      "spec": "O33 mm Inconel/316L intake valve, O7 mm stem, concentric spring & retainer (0-215 deg CAD).",
+      "thumbnail": "part_thumbnails/P-047.png"
+    },
+    {
+      "id": "P-048",
+      "name": "ExhaustValve_Cyl1",
+      "source_object": "ExhaustValve_Cyl1",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "exhaust_ss",
+      "material": "304L / 316L Heat-Resistant SS",
+      "size_mm": [
+        33.0,
+        58.0,
+        33.0
+      ],
+      "bbox_center_mm": [
+        -332.0,
+        -273.0,
+        230.0
+      ],
+      "volume_cm3": 14.66,
+      "mass_kg": 0.116,
+      "step_file": "P-048_ExhaustValve_Cyl1.step",
+      "spec": "O33 mm Inconel 751 exhaust valve, O7 mm stem, spring & retainer (515-720 deg CAD).",
+      "thumbnail": "part_thumbnails/P-048.png"
+    },
+    {
+      "id": "P-049",
+      "name": "Direct_H2_Injector_Cyl1",
+      "source_object": "Direct_H2_Injectors_316L",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "stainless_316",
+      "material": "316L Austenitic Stainless Steel",
+      "size_mm": [
+        18.0,
+        18.0,
+        82.0
+      ],
+      "bbox_center_mm": [
+        -291.0,
+        -266.0,
+        317.0
+      ],
+      "volume_cm3": 15.69,
+      "mass_kg": 0.125,
+      "step_file": "P-049_Direct_H2_Injector_Cyl1.step",
+      "spec": "15 bar post-IVC outward-opening 316L H2 injector (Cyl 1, SOI 225 CAD).",
+      "thumbnail": "part_thumbnails/P-049.png"
+    },
+    {
+      "id": "P-050",
+      "name": "Direct_H2_Injector_Cyl2",
+      "source_object": "Direct_H2_Injectors_316L",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "stainless_316",
+      "material": "316L Austenitic Stainless Steel",
+      "size_mm": [
+        18.0,
+        18.0,
+        82.0
+      ],
+      "bbox_center_mm": [
+        -141.0,
+        -266.0,
+        317.0
+      ],
+      "volume_cm3": 15.69,
+      "mass_kg": 0.125,
+      "step_file": "P-050_Direct_H2_Injector_Cyl2.step",
+      "spec": "15 bar post-IVC outward-opening 316L H2 injector (Cyl 2, SOI 225 CAD).",
+      "thumbnail": "part_thumbnails/P-050.png"
+    },
+    {
+      "id": "P-051",
+      "name": "Direct_H2_Injector_Cyl3",
+      "source_object": "Direct_H2_Injectors_316L",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "stainless_316",
+      "material": "316L Austenitic Stainless Steel",
+      "size_mm": [
+        18.0,
+        18.0,
+        82.0
+      ],
+      "bbox_center_mm": [
+        -241.0,
+        266.0,
+        317.0
+      ],
+      "volume_cm3": 15.69,
+      "mass_kg": 0.125,
+      "step_file": "P-051_Direct_H2_Injector_Cyl3.step",
+      "spec": "15 bar post-IVC outward-opening 316L H2 injector (Cyl 3, SOI 225 CAD).",
+      "thumbnail": "part_thumbnails/P-051.png"
+    },
+    {
+      "id": "P-052",
+      "name": "Direct_H2_Injector_Cyl4",
+      "source_object": "Direct_H2_Injectors_316L",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "stainless_316",
+      "material": "316L Austenitic Stainless Steel",
+      "size_mm": [
+        18.0,
+        18.0,
+        82.0
+      ],
+      "bbox_center_mm": [
+        -91.0,
+        266.0,
+        317.0
+      ],
+      "volume_cm3": 15.69,
+      "mass_kg": 0.125,
+      "step_file": "P-052_Direct_H2_Injector_Cyl4.step",
+      "spec": "15 bar post-IVC outward-opening 316L H2 injector (Cyl 4, SOI 225 CAD).",
+      "thumbnail": "part_thumbnails/P-052.png"
+    },
+    {
+      "id": "P-053",
+      "name": "Direct_WaterMist_Injector_Cyl1",
+      "source_object": "Direct_WaterMist_Injectors",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "anodized_blue",
+      "material": "6061-T6 Anodized Alu (Mist/H2O)",
+      "size_mm": [
+        15.0,
+        15.0,
+        72.0
+      ],
+      "bbox_center_mm": [
+        -321.0,
+        -286.0,
+        312.0
+      ],
+      "volume_cm3": 9.41,
+      "mass_kg": 0.025,
+      "step_file": "P-053_Direct_WaterMist_Injector_Cyl1.step",
+      "spec": "CA2067735A1 8 bar water-mist micro-injector (Cyl 1, 20% H2O/H2).",
+      "thumbnail": "part_thumbnails/P-053.png"
+    },
+    {
+      "id": "P-054",
+      "name": "Direct_WaterMist_Injector_Cyl2",
+      "source_object": "Direct_WaterMist_Injectors",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "anodized_blue",
+      "material": "6061-T6 Anodized Alu (Mist/H2O)",
+      "size_mm": [
+        15.0,
+        15.0,
+        72.0
+      ],
+      "bbox_center_mm": [
+        -171.0,
+        -286.0,
+        312.0
+      ],
+      "volume_cm3": 9.41,
+      "mass_kg": 0.025,
+      "step_file": "P-054_Direct_WaterMist_Injector_Cyl2.step",
+      "spec": "CA2067735A1 8 bar water-mist micro-injector (Cyl 2, 20% H2O/H2).",
+      "thumbnail": "part_thumbnails/P-054.png"
+    },
+    {
+      "id": "P-055",
+      "name": "Direct_WaterMist_Injector_Cyl3",
+      "source_object": "Direct_WaterMist_Injectors",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "anodized_blue",
+      "material": "6061-T6 Anodized Alu (Mist/H2O)",
+      "size_mm": [
+        15.0,
+        15.0,
+        72.0
+      ],
+      "bbox_center_mm": [
+        -271.0,
+        286.0,
+        312.0
+      ],
+      "volume_cm3": 9.41,
+      "mass_kg": 0.025,
+      "step_file": "P-055_Direct_WaterMist_Injector_Cyl3.step",
+      "spec": "CA2067735A1 8 bar water-mist micro-injector (Cyl 3, 20% H2O/H2).",
+      "thumbnail": "part_thumbnails/P-055.png"
+    },
+    {
+      "id": "P-056",
+      "name": "Direct_WaterMist_Injector_Cyl4",
+      "source_object": "Direct_WaterMist_Injectors",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "anodized_blue",
+      "material": "6061-T6 Anodized Alu (Mist/H2O)",
+      "size_mm": [
+        15.0,
+        15.0,
+        72.0
+      ],
+      "bbox_center_mm": [
+        -121.0,
+        286.0,
+        312.0
+      ],
+      "volume_cm3": 9.41,
+      "mass_kg": 0.025,
+      "step_file": "P-056_Direct_WaterMist_Injector_Cyl4.step",
+      "spec": "CA2067735A1 8 bar water-mist micro-injector (Cyl 4, 20% H2O/H2).",
+      "thumbnail": "part_thumbnails/P-056.png"
+    },
+    {
+      "id": "P-057",
+      "name": "ColdRange_SparkPlug_Cyl1",
+      "source_object": "ColdRange_SparkPlugs",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "ceramic_white",
+      "material": "Alumina Ceramic + Ni Electrode",
+      "size_mm": [
+        15.0,
+        93.0,
+        15.0
+      ],
+      "bbox_center_mm": [
+        -305.0,
+        -292.5,
+        250.0
+      ],
+      "volume_cm3": 11.13,
+      "mass_kg": 0.043,
+      "step_file": "P-057_ColdRange_SparkPlug_Cyl1.step",
+      "spec": "M14 heat-range 8-9 non-platinum cold spark plug (Cyl 1, 22 N.m).",
+      "thumbnail": "part_thumbnails/P-057.png"
+    },
+    {
+      "id": "P-058",
+      "name": "ColdRange_SparkPlug_Cyl2",
+      "source_object": "ColdRange_SparkPlugs",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "ceramic_white",
+      "material": "Alumina Ceramic + Ni Electrode",
+      "size_mm": [
+        15.0,
+        93.0,
+        15.0
+      ],
+      "bbox_center_mm": [
+        -155.0,
+        -292.5,
+        250.0
+      ],
+      "volume_cm3": 11.13,
+      "mass_kg": 0.043,
+      "step_file": "P-058_ColdRange_SparkPlug_Cyl2.step",
+      "spec": "M14 heat-range 8-9 non-platinum cold spark plug (Cyl 2, 22 N.m).",
+      "thumbnail": "part_thumbnails/P-058.png"
+    },
+    {
+      "id": "P-059",
+      "name": "ColdRange_SparkPlug_Cyl3",
+      "source_object": "ColdRange_SparkPlugs",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "ceramic_white",
+      "material": "Alumina Ceramic + Ni Electrode",
+      "size_mm": [
+        15.0,
+        93.0,
+        15.0
+      ],
+      "bbox_center_mm": [
+        -255.0,
+        292.5,
+        250.0
+      ],
+      "volume_cm3": 11.13,
+      "mass_kg": 0.043,
+      "step_file": "P-059_ColdRange_SparkPlug_Cyl3.step",
+      "spec": "M14 heat-range 8-9 non-platinum cold spark plug (Cyl 3, 22 N.m).",
+      "thumbnail": "part_thumbnails/P-059.png"
+    },
+    {
+      "id": "P-060",
+      "name": "ColdRange_SparkPlug_Cyl4",
+      "source_object": "ColdRange_SparkPlugs",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "ceramic_white",
+      "material": "Alumina Ceramic + Ni Electrode",
+      "size_mm": [
+        15.0,
+        93.0,
+        15.0
+      ],
+      "bbox_center_mm": [
+        -105.0,
+        292.5,
+        250.0
+      ],
+      "volume_cm3": 11.13,
+      "mass_kg": 0.043,
+      "step_file": "P-060_ColdRange_SparkPlug_Cyl4.step",
+      "spec": "M14 heat-range 8-9 non-platinum cold spark plug (Cyl 4, 22 N.m).",
+      "thumbnail": "part_thumbnails/P-060.png"
+    },
+    {
+      "id": "P-061",
+      "name": "CoilOnPlug_Pack_Cyl1",
+      "source_object": "CoilOnPlug_Packs",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "coil_black",
+      "material": "Epoxy-Potted Silicon Steel",
+      "size_mm": [
+        24.0,
+        18.0,
+        24.0
+      ],
+      "bbox_center_mm": [
+        -305.0,
+        -348.0,
+        250.0
+      ],
+      "volume_cm3": 10.37,
+      "mass_kg": 0.017,
+      "step_file": "P-061_CoilOnPlug_Pack_Cyl1.step",
+      "spec": "Exterior valve-cover inductive ignition coil pack (Cyl 1, |Y|=348 mm).",
+      "thumbnail": "part_thumbnails/P-061.png"
+    },
+    {
+      "id": "P-062",
+      "name": "CoilOnPlug_Pack_Cyl2",
+      "source_object": "CoilOnPlug_Packs",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "coil_black",
+      "material": "Epoxy-Potted Silicon Steel",
+      "size_mm": [
+        24.0,
+        18.0,
+        24.0
+      ],
+      "bbox_center_mm": [
+        -155.0,
+        -348.0,
+        250.0
+      ],
+      "volume_cm3": 10.37,
+      "mass_kg": 0.017,
+      "step_file": "P-062_CoilOnPlug_Pack_Cyl2.step",
+      "spec": "Exterior valve-cover inductive ignition coil pack (Cyl 2, |Y|=348 mm).",
+      "thumbnail": "part_thumbnails/P-062.png"
+    },
+    {
+      "id": "P-063",
+      "name": "CoilOnPlug_Pack_Cyl3",
+      "source_object": "CoilOnPlug_Packs",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "coil_black",
+      "material": "Epoxy-Potted Silicon Steel",
+      "size_mm": [
+        24.0,
+        18.0,
+        24.0
+      ],
+      "bbox_center_mm": [
+        -255.0,
+        348.0,
+        250.0
+      ],
+      "volume_cm3": 10.37,
+      "mass_kg": 0.017,
+      "step_file": "P-063_CoilOnPlug_Pack_Cyl3.step",
+      "spec": "Exterior valve-cover inductive ignition coil pack (Cyl 3, |Y|=348 mm).",
+      "thumbnail": "part_thumbnails/P-063.png"
+    },
+    {
+      "id": "P-064",
+      "name": "CoilOnPlug_Pack_Cyl4",
+      "source_object": "CoilOnPlug_Packs",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "coil_black",
+      "material": "Epoxy-Potted Silicon Steel",
+      "size_mm": [
+        24.0,
+        18.0,
+        24.0
+      ],
+      "bbox_center_mm": [
+        -105.0,
+        348.0,
+        250.0
+      ],
+      "volume_cm3": 10.37,
+      "mass_kg": 0.017,
+      "step_file": "P-064_CoilOnPlug_Pack_Cyl4.step",
+      "spec": "Exterior valve-cover inductive ignition coil pack (Cyl 4, |Y|=348 mm).",
+      "thumbnail": "part_thumbnails/P-064.png"
+    },
+    {
+      "id": "P-065",
+      "name": "H2_DI_FuelRail_Right",
+      "source_object": "H2_DI_FuelRails_316L",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "stainless_316",
+      "material": "316L Austenitic Stainless Steel",
+      "size_mm": [
+        271.0,
+        28.0,
+        30.0
+      ],
+      "bbox_center_mm": [
+        -217.5,
+        -266.0,
+        365.0
+      ],
+      "volume_cm3": 128.18,
+      "mass_kg": 1.024,
+      "step_file": "P-065_H2_DI_FuelRail_Right.step",
+      "spec": "O22 x 240 mm 316L seamless manifold feeding 15 bar H2 injectors (Cyl 1 & 2). Incl. hex end-plugs & feed tee.",
+      "thumbnail": "part_thumbnails/P-065.png"
+    },
+    {
+      "id": "P-066",
+      "name": "H2_DI_FuelRail_Left",
+      "source_object": "H2_DI_FuelRails_316L",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "stainless_316",
+      "material": "316L Austenitic Stainless Steel",
+      "size_mm": [
+        266.0,
+        28.0,
+        30.0
+      ],
+      "bbox_center_mm": [
+        -170.0,
+        266.0,
+        365.0
+      ],
+      "volume_cm3": 126.28,
+      "mass_kg": 1.009,
+      "step_file": "P-066_H2_DI_FuelRail_Left.step",
+      "spec": "O22 x 240 mm 316L seamless manifold feeding 15 bar H2 injectors (Cyl 3 & 4). Incl. hex end-plugs & feed tee.",
+      "thumbnail": "part_thumbnails/P-066.png"
+    },
+    {
+      "id": "P-067",
+      "name": "H2_Rail_PressureSensor",
+      "source_object": "H2_Rail_PressureSensor",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "stainless_316",
+      "material": "316L Austenitic Stainless Steel",
+      "size_mm": [
+        25.0,
+        25.0,
+        25.0
+      ],
+      "bbox_center_mm": [
+        -322.0,
+        -266.0,
+        384.5
+      ],
+      "volume_cm3": 8.95,
+      "mass_kg": 0.072,
+      "step_file": "P-067_H2_Rail_PressureSensor.step",
+      "spec": "0-25 bar 316L Bosch-style hex-body fuel-rail pressure transducer (feeds ECU closed-loop trim).",
+      "thumbnail": "part_thumbnails/P-067.png"
+    },
+    {
+      "id": "P-068",
+      "name": "H2_Rail_Sensor_Connector",
+      "source_object": "H2_Rail_Sensor_Connector",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "coil_black",
+      "material": "Epoxy-Potted Silicon Steel",
+      "size_mm": [
+        16.0,
+        15.0,
+        14.0
+      ],
+      "bbox_center_mm": [
+        -322.0,
+        -266.0,
+        404.0
+      ],
+      "volume_cm3": 3.36,
+      "mass_kg": 0.006,
+      "step_file": "P-068_H2_Rail_Sensor_Connector.step",
+      "spec": "3-pin epoxy-potted Deutsch/Bosch waterproof electrical harness socket on H2 rail sensor.",
+      "thumbnail": "part_thumbnails/P-068.png"
+    },
+    {
+      "id": "P-069",
+      "name": "WaterMist_DI_Rail_Right",
+      "source_object": "WaterMist_DI_Rails",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "anodized_blue",
+      "material": "6061-T6 Anodized Alu (Mist/H2O)",
+      "size_mm": [
+        269.0,
+        22.0,
+        24.5
+      ],
+      "bbox_center_mm": [
+        -217.5,
+        -286.0,
+        353.8
+      ],
+      "volume_cm3": 69.12,
+      "mass_kg": 0.187,
+      "step_file": "P-069_WaterMist_DI_Rail_Right.step",
+      "spec": "O16 x 240 mm anodized 8 bar distilled water-mist manifold (Cyl 1 & 2). Incl. hex end-plugs & feed tee.",
+      "thumbnail": "part_thumbnails/P-069.png"
+    },
+    {
+      "id": "P-070",
+      "name": "WaterMist_DI_Rail_Left",
+      "source_object": "WaterMist_DI_Rails",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "anodized_blue",
+      "material": "6061-T6 Anodized Alu (Mist/H2O)",
+      "size_mm": [
+        264.0,
+        22.0,
+        24.5
+      ],
+      "bbox_center_mm": [
+        -170.0,
+        286.0,
+        353.8
+      ],
+      "volume_cm3": 68.12,
+      "mass_kg": 0.184,
+      "step_file": "P-070_WaterMist_DI_Rail_Left.step",
+      "spec": "O16 x 240 mm anodized 8 bar distilled water-mist manifold (Cyl 3 & 4). Incl. hex end-plugs & feed tee.",
+      "thumbnail": "part_thumbnails/P-070.png"
+    },
+    {
+      "id": "P-071",
+      "name": "Meyer_MixingPlenum_Housing",
+      "source_object": "Meyer_MixingPlenum_Housing",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "machined_alu",
+      "material": "6061-T6 / 4032-T6 Billet Alu",
+      "size_mm": [
+        140.0,
+        140.0,
+        145.0
+      ],
+      "bbox_center_mm": [
+        -205.0,
+        0.0,
+        437.5
+      ],
+      "volume_cm3": 1056.58,
+      "mass_kg": 2.853,
+      "step_file": "P-071_Meyer_MixingPlenum_Housing.step",
+      "spec": "O140 x 173 mm US4389981A upper-trap mixing chamber (O2.2 lean air + 15% EGR + trim H2).",
+      "thumbnail": "part_thumbnails/P-071.png"
+    },
+    {
+      "id": "P-072",
+      "name": "Plenum_PressureReliefValve",
+      "source_object": "Plenum_PressureReliefValve",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "brass",
+      "material": "C36000 Free-Machining Brass",
+      "size_mm": [
+        24.0,
+        24.0,
+        28.0
+      ],
+      "bbox_center_mm": [
+        -183.0,
+        0.0,
+        524.0
+      ],
+      "volume_cm3": 12.67,
+      "mass_kg": 0.108,
+      "step_file": "P-072_Plenum_PressureReliefValve.step",
+      "spec": "Brass/316L emergency top rupture relief valve on plenum dome (Z=510..538 mm).",
+      "thumbnail": "part_thumbnails/P-072.png"
+    },
+    {
+      "id": "P-073",
+      "name": "Meyer_Plenum_SightCollar",
+      "source_object": "Meyer_Plenum_SightCollar",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "acrylic_clear",
+      "material": "Borosilicate Glass / Polycarb",
+      "size_mm": [
+        132.0,
+        132.0,
+        66.0
+      ],
+      "bbox_center_mm": [
+        -205.0,
+        0.0,
+        432.0
+      ],
+      "volume_cm3": 136.94,
+      "mass_kg": 0.163,
+      "step_file": "P-073_Meyer_Plenum_SightCollar.step",
+      "spec": "O132 OD x 66 mm H polycarbonate inspection band w/ O64 mm throttle inlet.",
+      "thumbnail": "part_thumbnails/P-073.png"
+    },
+    {
+      "id": "P-074",
+      "name": "Meyer_UpperTrap_DiffuserCone",
+      "source_object": "Meyer_UpperTrap_DiffuserCone",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "brass",
+      "material": "C36000 Free-Machining Brass",
+      "size_mm": [
+        88.0,
+        88.0,
+        38.0
+      ],
+      "bbox_center_mm": [
+        -205.0,
+        0.0,
+        443.0
+      ],
+      "volume_cm3": 109.35,
+      "mass_kg": 0.929,
+      "step_file": "P-074_Meyer_UpperTrap_DiffuserCone.step",
+      "spec": "C36000 brass downward-deflecting H2 baffle cone (US4389981A Claims 7-8).",
+      "thumbnail": "part_thumbnails/P-074.png"
+    },
+    {
+      "id": "P-075",
+      "name": "Turbo_ChargeAir_Intercooler",
+      "source_object": "Turbo_ChargeAir_Intercooler",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "machined_alu",
+      "material": "6061-T6 / 4032-T6 Billet Alu",
+      "size_mm": [
+        118.0,
+        176.0,
+        92.0
+      ],
+      "bbox_center_mm": [
+        -365.0,
+        0.0,
+        435.0
+      ],
+      "volume_cm3": 1482.4,
+      "mass_kg": 4.002,
+      "step_file": "P-075_Turbo_ChargeAir_Intercooler.step",
+      "spec": "Rev 2.0 66x170x88 mm air-to-air bar-and-plate intercooler w/ 7 cooling fins.",
+      "thumbnail": "part_thumbnails/P-075.png"
+    },
+    {
+      "id": "P-076",
+      "name": "Turbocharger_Compressor_Assy",
+      "source_object": "Turbocharger_Compressor_Assy",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "machined_alu",
+      "material": "6061-T6 / 4032-T6 Billet Alu",
+      "size_mm": [
+        72.0,
+        186.8,
+        131.8
+      ],
+      "bbox_center_mm": [
+        -454.0,
+        67.6,
+        394.9
+      ],
+      "volume_cm3": 486.48,
+      "mass_kg": 1.313,
+      "step_file": "P-076_Turbocharger_Compressor_Assy.step",
+      "spec": "Rev 2.0 0.6 bar centrifugal compressor housing & compressed charge ducting.",
+      "thumbnail": "part_thumbnails/P-076.png"
+    },
+    {
+      "id": "P-077",
+      "name": "Turbocharger_Turbine_Hot",
+      "source_object": "Turbocharger_Turbine_Hot",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "exhaust_ss",
+      "material": "304L / 316L Heat-Resistant SS",
+      "size_mm": [
+        68.0,
+        68.0,
+        68.0
+      ],
+      "bbox_center_mm": [
+        -412.0,
+        125.0,
+        365.0
+      ],
+      "volume_cm3": 150.82,
+      "mass_kg": 1.191,
+      "step_file": "P-077_Turbocharger_Turbine_Hot.step",
+      "spec": "304/316L turbine volute & shaft cartridge driven by left-bank exhaust.",
+      "thumbnail": "part_thumbnails/P-077.png"
+    },
+    {
+      "id": "P-078",
+      "name": "AirFilter_IntakeCone",
+      "source_object": "AirFilter_IntakeCone",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "anodized_red",
+      "material": "6061-T6 Anodized Alu (Cover/QD)",
+      "size_mm": [
+        74.0,
+        88.0,
+        88.0
+      ],
+      "bbox_center_mm": [
+        -518.0,
+        125.0,
+        365.0
+      ],
+      "volume_cm3": 322.06,
+      "mass_kg": 0.87,
+      "step_file": "P-078_AirFilter_IntakeCone.step",
+      "spec": "O96->O72 mm pleated high-flow intake air filter cone.",
+      "thumbnail": "part_thumbnails/P-078.png"
+    },
+    {
+      "id": "P-079",
+      "name": "AirIntake_ThrottleBody",
+      "source_object": "AirIntake_ThrottleBody",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "machined_alu",
+      "material": "6061-T6 / 4032-T6 Billet Alu",
+      "size_mm": [
+        40.0,
+        64.0,
+        64.0
+      ],
+      "bbox_center_mm": [
+        -292.0,
+        0.0,
+        435.0
+      ],
+      "volume_cm3": 128.68,
+      "mass_kg": 0.347,
+      "step_file": "P-079_AirIntake_ThrottleBody.step",
+      "spec": "O64 mm CNC throttle neck feeding mixing plenum inlet.",
+      "thumbnail": "part_thumbnails/P-079.png"
+    },
+    {
+      "id": "P-080",
+      "name": "Intake_Runner_Cyl1",
+      "source_object": "Intake_Runners_Alu",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "cast_alu",
+      "material": "356-T6 Cast Aluminum",
+      "size_mm": [
+        132.6,
+        213.0,
+        91.0
+      ],
+      "bbox_center_mm": [
+        -259.8,
+        -152.7,
+        349.5
+      ],
+      "volume_cm3": 233.71,
+      "mass_kg": 0.626,
+      "step_file": "P-080_Intake_Runner_Cyl1.step",
+      "spec": "O33 mm OD 356-T6 cast aluminum intake runner (Plenum -> Cyl 1).",
+      "thumbnail": "part_thumbnails/P-080.png"
+    },
+    {
+      "id": "P-081",
+      "name": "Intake_Runner_Cyl2",
+      "source_object": "Intake_Runners_Alu",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "cast_alu",
+      "material": "356-T6 Cast Aluminum",
+      "size_mm": [
+        85.7,
+        208.7,
+        91.0
+      ],
+      "bbox_center_mm": [
+        -176.8,
+        -154.8,
+        349.5
+      ],
+      "volume_cm3": 209.14,
+      "mass_kg": 0.56,
+      "step_file": "P-081_Intake_Runner_Cyl2.step",
+      "spec": "O33 mm OD 356-T6 cast aluminum intake runner (Plenum -> Cyl 2).",
+      "thumbnail": "part_thumbnails/P-081.png"
+    },
+    {
+      "id": "P-082",
+      "name": "Intake_Runner_Cyl3",
+      "source_object": "Intake_Runners_Alu",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "cast_alu",
+      "material": "356-T6 Cast Aluminum",
+      "size_mm": [
+        85.7,
+        208.7,
+        91.0
+      ],
+      "bbox_center_mm": [
+        -233.2,
+        154.8,
+        349.5
+      ],
+      "volume_cm3": 209.14,
+      "mass_kg": 0.56,
+      "step_file": "P-082_Intake_Runner_Cyl3.step",
+      "spec": "O33 mm OD 356-T6 cast aluminum intake runner (Plenum -> Cyl 3).",
+      "thumbnail": "part_thumbnails/P-082.png"
+    },
+    {
+      "id": "P-083",
+      "name": "Intake_Runner_Cyl4",
+      "source_object": "Intake_Runners_Alu",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "cast_alu",
+      "material": "356-T6 Cast Aluminum",
+      "size_mm": [
+        132.6,
+        213.0,
+        91.0
+      ],
+      "bbox_center_mm": [
+        -150.2,
+        152.7,
+        349.5
+      ],
+      "volume_cm3": 233.71,
+      "mass_kg": 0.626,
+      "step_file": "P-083_Intake_Runner_Cyl4.step",
+      "spec": "O33 mm OD 356-T6 cast aluminum intake runner (Plenum -> Cyl 4).",
+      "thumbnail": "part_thumbnails/P-083.png"
+    },
+    {
+      "id": "P-084",
+      "name": "Meyer_LinearValve_Body",
+      "source_object": "Meyer_LinearValve_Body",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "stainless_316",
+      "material": "316L Austenitic Stainless Steel",
+      "size_mm": [
+        124.0,
+        46.0,
+        56.0
+      ],
+      "bbox_center_mm": [
+        -72.0,
+        -120.0,
+        451.0
+      ],
+      "volume_cm3": 172.85,
+      "mass_kg": 1.381,
+      "step_file": "P-084_Meyer_LinearValve_Body.step",
+      "spec": "Machined 316L US4389981A Fig. 3 cutaway housing w/ O32 bore & end caps.",
+      "thumbnail": "part_thumbnails/P-084.png"
+    },
+    {
+      "id": "P-085",
+      "name": "Vacuum_Shutoff_Solenoid",
+      "source_object": "Vacuum_Shutoff_Solenoid",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "coil_black",
+      "material": "Epoxy-Potted Silicon Steel",
+      "size_mm": [
+        40.0,
+        40.0,
+        46.0
+      ],
+      "bbox_center_mm": [
+        -94.0,
+        -120.0,
+        502.0
+      ],
+      "volume_cm3": 57.81,
+      "mass_kg": 0.095,
+      "step_file": "P-085_Vacuum_Shutoff_Solenoid.step",
+      "spec": "12V failsafe normally-closed diaphragm/solenoid interlock (<200 ms H2 trip shutoff).",
+      "thumbnail": "part_thumbnails/P-085.png"
+    },
+    {
+      "id": "P-086",
+      "name": "LinearValve_TaperedPin_Assy",
+      "source_object": "LinearValve_TaperedPin_Assy",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "brass",
+      "material": "C36000 Free-Machining Brass",
+      "size_mm": [
+        86.0,
+        24.0,
+        24.0
+      ],
+      "bbox_center_mm": [
+        -97.0,
+        -120.0,
+        455.0
+      ],
+      "volume_cm3": 18.11,
+      "mass_kg": 0.154,
+      "step_file": "P-086_LinearValve_TaperedPin_Assy.step",
+      "spec": "C36000 tapered metering pin (O5->O23 mm), O9x86 mm pushrod & 2x knurled idle nuts.",
+      "thumbnail": "part_thumbnails/P-086.png"
+    },
+    {
+      "id": "P-087",
+      "name": "H2_FlameArrestor_Housing",
+      "source_object": "H2_FlameArrestor_Housing",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "stainless_316",
+      "material": "316L Austenitic Stainless Steel",
+      "size_mm": [
+        68.0,
+        42.0,
+        42.0
+      ],
+      "bbox_center_mm": [
+        44.0,
+        -120.0,
+        455.0
+      ],
+      "volume_cm3": 49.88,
+      "mass_kg": 0.399,
+      "step_file": "P-087_H2_FlameArrestor_Housing.step",
+      "spec": "316L hex retaining fittings housing main H2 quenching core #1.",
+      "thumbnail": "part_thumbnails/P-087.png"
+    },
+    {
+      "id": "P-088",
+      "name": "H2_FlameArrestor_SinteredBronze",
+      "source_object": "H2_FlameArrestor_SinteredBronze",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "sintered_bronze",
+      "material": "20 um Porous Sintered Bronze",
+      "size_mm": [
+        36.0,
+        35.0,
+        35.0
+      ],
+      "bbox_center_mm": [
+        44.0,
+        -120.0,
+        455.0
+      ],
+      "volume_cm3": 34.64,
+      "mass_kg": 0.222,
+      "step_file": "P-088_H2_FlameArrestor_SinteredBronze.step",
+      "spec": "20 um sintered porous bronze core (<0.64 mm H2 quenching distance).",
+      "thumbnail": "part_thumbnails/P-088.png"
+    },
+    {
+      "id": "P-089",
+      "name": "Cooled_EGR_HeatExchanger",
+      "source_object": "Cooled_EGR_HeatExchanger",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "stainless_316",
+      "material": "316L Austenitic Stainless Steel",
+      "size_mm": [
+        200.0,
+        84.0,
+        84.0
+      ],
+      "bbox_center_mm": [
+        -140.0,
+        135.0,
+        448.0
+      ],
+      "volume_cm3": 798.24,
+      "mass_kg": 6.378,
+      "step_file": "P-089_Cooled_EGR_HeatExchanger.step",
+      "spec": "O60 x 200 mm 316L shell + 14x O84 mm fins cooling 15% recirculated exhaust.",
+      "thumbnail": "part_thumbnails/P-089.png"
+    },
+    {
+      "id": "P-090",
+      "name": "EGR_FlameArrestor_Bronze",
+      "source_object": "EGR_FlameArrestor_Bronze",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "sintered_bronze",
+      "material": "20 um Porous Sintered Bronze",
+      "size_mm": [
+        36.0,
+        32.0,
+        32.0
+      ],
+      "bbox_center_mm": [
+        -258.0,
+        135.0,
+        448.0
+      ],
+      "volume_cm3": 28.95,
+      "mass_kg": 0.185,
+      "step_file": "P-090_EGR_FlameArrestor_Bronze.step",
+      "spec": "Secondary O32 x 38 mm sintered bronze arrestor protecting EGR plenum entry.",
+      "thumbnail": "part_thumbnails/P-090.png"
+    },
+    {
+      "id": "P-091",
+      "name": "EGR_Return_Tube",
+      "source_object": "EGR_Return_Tube",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "exhaust_ss",
+      "material": "304L / 316L Heat-Resistant SS",
+      "size_mm": [
+        77.5,
+        117.9,
+        24.0
+      ],
+      "bbox_center_mm": [
+        -286.7,
+        91.5,
+        448.0
+      ],
+      "volume_cm3": 72.04,
+      "mass_kg": 0.569,
+      "step_file": "P-091_EGR_Return_Tube.step",
+      "spec": "O24 mm OD 316L return bend from EGR cooler into arrestor #2.",
+      "thumbnail": "part_thumbnails/P-091.png"
+    },
+    {
+      "id": "P-092",
+      "name": "AnyWater_Tank_Shell",
+      "source_object": "AnyWater_Tank_Shell",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "acrylic_clear",
+      "material": "Borosilicate Glass / Polycarb",
+      "size_mm": [
+        180.0,
+        240.0,
+        336.0
+      ],
+      "bbox_center_mm": [
+        465.0,
+        -205.0,
+        248.0
+      ],
+      "volume_cm3": 2386.8,
+      "mass_kg": 2.84,
+      "step_file": "P-092_AnyWater_Tank_Shell.step",
+      "spec": "14.0 L translucent HDPE/PC raw water reservoir (tap, rain, brackish, or seawater).",
+      "thumbnail": "part_thumbnails/P-092.png"
+    },
+    {
+      "id": "P-093",
+      "name": "AnyWater_FillCap",
+      "source_object": "AnyWater_FillCap",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "anodized_blue",
+      "material": "6061-T6 Anodized Alu (Mist/H2O)",
+      "size_mm": [
+        64.0,
+        64.0,
+        18.0
+      ],
+      "bbox_center_mm": [
+        465.0,
+        -205.0,
+        421.0
+      ],
+      "volume_cm3": 57.91,
+      "mass_kg": 0.156,
+      "step_file": "P-093_AnyWater_FillCap.step",
+      "spec": "O64 mm vented Viton-sealed quick-fill neck cap.",
+      "thumbnail": "part_thumbnails/P-093.png"
+    },
+    {
+      "id": "P-094",
+      "name": "AnyWater_LiquidVolume",
+      "source_object": "AnyWater_LiquidVolume",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "water_blue",
+      "material": "Process Distilled / Feed Water",
+      "size_mm": [
+        162.0,
+        222.0,
+        232.0
+      ],
+      "bbox_center_mm": [
+        465.0,
+        -205.0,
+        204.0
+      ],
+      "volume_cm3": 8343.65,
+      "mass_kg": 8.344,
+      "step_file": "P-094_AnyWater_LiquidVolume.step",
+      "spec": "Nominal 78% raw feed-water reserve (~10.9 L shown; 14.0 L full capacity).",
+      "thumbnail": "part_thumbnails/P-094.png"
+    },
+    {
+      "id": "P-095",
+      "name": "Water_50um_InlineFilter",
+      "source_object": "Water_50um_InlineFilter",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "acrylic_clear",
+      "material": "Borosilicate Glass / Polycarb",
+      "size_mm": [
+        48.0,
+        48.0,
+        96.0
+      ],
+      "bbox_center_mm": [
+        320.0,
+        -235.0,
+        140.0
+      ],
+      "volume_cm3": 173.72,
+      "mass_kg": 0.207,
+      "step_file": "P-095_Water_50um_InlineFilter.step",
+      "spec": "O48 x 96 mm 316L mesh particulate & sediment strainer bowl.",
+      "thumbnail": "part_thumbnails/P-095.png"
+    },
+    {
+      "id": "P-096",
+      "name": "Water_Filter_TopCap",
+      "source_object": "Water_FilterCap_Pump",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "anodized_blue",
+      "material": "6061-T6 Anodized Alu (Mist/H2O)",
+      "size_mm": [
+        56.0,
+        56.0,
+        16.0
+      ],
+      "bbox_center_mm": [
+        320.0,
+        -235.0,
+        196.0
+      ],
+      "volume_cm3": 39.41,
+      "mass_kg": 0.106,
+      "step_file": "P-096_Water_Filter_TopCap.step",
+      "spec": "O56 x 16 mm anodized filter head cap w/ Viton seal.",
+      "thumbnail": "part_thumbnails/P-096.png"
+    },
+    {
+      "id": "P-097",
+      "name": "Water_MeteringPump_Motor",
+      "source_object": "Water_FilterCap_Pump",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "anodized_blue",
+      "material": "6061-T6 Anodized Alu (Mist/H2O)",
+      "size_mm": [
+        92.0,
+        64.0,
+        64.0
+      ],
+      "bbox_center_mm": [
+        316.0,
+        -135.0,
+        122.0
+      ],
+      "volume_cm3": 295.96,
+      "mass_kg": 0.799,
+      "step_file": "P-097_Water_MeteringPump_Motor.step",
+      "spec": "12V DC brushed/BLDC PWM-controlled metering pump motor (O64 x 92 mm).",
+      "thumbnail": "part_thumbnails/P-097.png"
+    },
+    {
+      "id": "P-098",
+      "name": "Water_MeteringPump_Head",
+      "source_object": "Water_FilterCap_Pump",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "anodized_blue",
+      "material": "6061-T6 Anodized Alu (Mist/H2O)",
+      "size_mm": [
+        42.0,
+        58.0,
+        58.0
+      ],
+      "bbox_center_mm": [
+        252.0,
+        -135.0,
+        122.0
+      ],
+      "volume_cm3": 141.29,
+      "mass_kg": 0.381,
+      "step_file": "P-098_Water_MeteringPump_Head.step",
+      "spec": "8+ bar positive-displacement diaphragm pump head regulating reactor pressure.",
+      "thumbnail": "part_thumbnails/P-098.png"
+    },
+    {
+      "id": "P-099",
+      "name": "Al_H2O_Reactor_Vessel_316L",
+      "source_object": "Al_H2O_Reactor_Vessel_316L",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "stainless_316",
+      "material": "316L Austenitic Stainless Steel",
+      "size_mm": [
+        254.0,
+        254.0,
+        330.0
+      ],
+      "bbox_center_mm": [
+        315.0,
+        145.0,
+        245.0
+      ],
+      "volume_cm3": 3664.47,
+      "mass_kg": 29.279,
+      "step_file": "P-099_Al_H2O_Reactor_Vessel_316L.step",
+      "spec": "ASME SA-240 O210x6 mm wall 316L reactor (6.0 bar nom, 32+ bar burst) + 316L cooling jacket.",
+      "thumbnail": "part_thumbnails/P-099.png"
+    },
+    {
+      "id": "P-100",
+      "name": "AlOH3_Slurry_DrainValve",
+      "source_object": "AlOH3_Slurry_DrainValve",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "brass",
+      "material": "C36000 Free-Machining Brass",
+      "size_mm": [
+        68.0,
+        32.0,
+        26.0
+      ],
+      "bbox_center_mm": [
+        333.0,
+        145.0,
+        93.0
+      ],
+      "volume_cm3": 23.81,
+      "mass_kg": 0.202,
+      "step_file": "P-100_AlOH3_Slurry_DrainValve.step",
+      "spec": "C36000 bottom cone drain ball valve recovering benign Al(OH)3 byproduct slurry.",
+      "thumbnail": "part_thumbnails/P-100.png"
+    },
+    {
+      "id": "P-101",
+      "name": "Reactor_12V_PreHeater",
+      "source_object": "Reactor_12V_PreHeater",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "anodized_red",
+      "material": "6061-T6 Anodized Alu (Cover/QD)",
+      "size_mm": [
+        32.0,
+        72.0,
+        32.0
+      ],
+      "bbox_center_mm": [
+        315.0,
+        105.0,
+        118.0
+      ],
+      "volume_cm3": 34.38,
+      "mass_kg": 0.093,
+      "step_file": "P-101_Reactor_12V_PreHeater.step",
+      "spec": "Rev 2.0 12V 150W thermostatic sump cartridge eliminating -10 C cold-start delay.",
+      "thumbnail": "part_thumbnails/P-101.png"
+    },
+    {
+      "id": "P-102",
+      "name": "Reactor_LiquidCool_Radiator",
+      "source_object": "Reactor_LiquidCool_Radiator",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "machined_alu",
+      "material": "6061-T6 / 4032-T6 Billet Alu",
+      "size_mm": [
+        161.7,
+        231.7,
+        272.7
+      ],
+      "bbox_center_mm": [
+        469.2,
+        179.8,
+        229.3
+      ],
+      "volume_cm3": 3781.29,
+      "mass_kg": 10.209,
+      "step_file": "P-102_Reactor_LiquidCool_Radiator.step",
+      "spec": "Rev 2.0 UA >= 650 W/K liquid cooling radiator + upper/lower circulation hoses.",
+      "thumbnail": "part_thumbnails/P-102.png"
+    },
+    {
+      "id": "P-103",
+      "name": "Reactor_Cooling_Shroud",
+      "source_object": "Reactor_Cooling_FanShroud",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "coil_black",
+      "material": "Epoxy-Potted Silicon Steel",
+      "size_mm": [
+        22.0,
+        176.0,
+        180.0
+      ],
+      "bbox_center_mm": [
+        464.0,
+        165.0,
+        208.0
+      ],
+      "volume_cm3": 696.96,
+      "mass_kg": 1.15,
+      "step_file": "P-103_Reactor_Cooling_Shroud.step",
+      "spec": "Compact ducted fan shroud directing airflow through cooling radiator core.",
+      "thumbnail": "part_thumbnails/P-103.png"
+    },
+    {
+      "id": "P-104",
+      "name": "Reactor_Cooling_Fan",
+      "source_object": "Reactor_Cooling_FanShroud",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "coil_black",
+      "material": "Epoxy-Potted Silicon Steel",
+      "size_mm": [
+        12.0,
+        152.0,
+        152.0
+      ],
+      "bbox_center_mm": [
+        446.0,
+        165.0,
+        208.0
+      ],
+      "volume_cm3": 217.75,
+      "mass_kg": 0.359,
+      "step_file": "P-104_Reactor_Cooling_Fan.step",
+      "spec": "O152 mm 12V axial radiator cooling fan rejecting 45.5 kW peak Al-H2O reaction heat.",
+      "thumbnail": "part_thumbnails/P-104.png"
+    },
+    {
+      "id": "P-105",
+      "name": "Reactor_SightWindow_Glass",
+      "source_object": "Reactor_SightWindow_Glass",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "acrylic_clear",
+      "material": "Borosilicate Glass / Polycarb",
+      "size_mm": [
+        76.0,
+        8.0,
+        204.0
+      ],
+      "bbox_center_mm": [
+        315.0,
+        42.0,
+        267.0
+      ],
+      "volume_cm3": 124.03,
+      "mass_kg": 0.148,
+      "step_file": "P-105_Reactor_SightWindow_Glass.step",
+      "spec": "76 x 204 x 8 mm tempered borosilicate viewport bolted over Viton/PTFE gaskets.",
+      "thumbnail": "part_thumbnails/P-105.png"
+    },
+    {
+      "id": "P-106",
+      "name": "Al_Pellet_Cartridge_Basket",
+      "source_object": "Al_Pellet_Cartridge_Basket",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "al_pellets",
+      "material": "316L Basket + Activated Al Charge",
+      "size_mm": [
+        152.0,
+        152.0,
+        244.2
+      ],
+      "bbox_center_mm": [
+        315.0,
+        145.0,
+        292.1
+      ],
+      "volume_cm3": 1268.94,
+      "mass_kg": 2.919,
+      "step_file": "P-106_Al_Pellet_Cartridge_Basket.step",
+      "spec": "Perforated 316L lift-out basket loaded w/ 4.5 kg Ga-In-Sn/Bi-Sn activated Al pellets.",
+      "thumbnail": "part_thumbnails/P-106.png"
+    },
+    {
+      "id": "P-107",
+      "name": "Reactor_TopLid_Assy",
+      "source_object": "Reactor_TopLid_Assy",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "stainless_316",
+      "material": "316L Austenitic Stainless Steel",
+      "size_mm": [
+        254.0,
+        254.0,
+        54.0
+      ],
+      "bbox_center_mm": [
+        315.0,
+        145.0,
+        431.0
+      ],
+      "volume_cm3": 1457.75,
+      "mass_kg": 11.647,
+      "step_file": "P-107_Reactor_TopLid_Assy.step",
+      "spec": "O254 x 16 mm 316L dished closure flange + 12x M12 star-torqued bolts (45 N.m).",
+      "thumbnail": "part_thumbnails/P-107.png"
+    },
+    {
+      "id": "P-108",
+      "name": "Reactor_8bar_ASME_PRV",
+      "source_object": "Reactor_PRV_And_Gauge",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "brass",
+      "material": "C36000 Free-Machining Brass",
+      "size_mm": [
+        26.0,
+        26.0,
+        42.0
+      ],
+      "bbox_center_mm": [
+        351.0,
+        171.0,
+        467.0
+      ],
+      "volume_cm3": 22.3,
+      "mass_kg": 0.19,
+      "step_file": "P-108_Reactor_8bar_ASME_PRV.step",
+      "spec": "Calibrated 8.0 bar (116 psi) ASME Sec. VIII spring safety relief valve.",
+      "thumbnail": "part_thumbnails/P-108.png"
+    },
+    {
+      "id": "P-109",
+      "name": "Reactor_PressureGauge",
+      "source_object": "Reactor_PRV_And_Gauge",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "brass",
+      "material": "C36000 Free-Machining Brass",
+      "size_mm": [
+        48.0,
+        16.0,
+        64.0
+      ],
+      "bbox_center_mm": [
+        283.0,
+        117.0,
+        478.0
+      ],
+      "volume_cm3": 32.96,
+      "mass_kg": 0.28,
+      "step_file": "P-109_Reactor_PressureGauge.step",
+      "spec": "0-16 bar glycerin-damped stainless/brass local vessel pressure gauge.",
+      "thumbnail": "part_thumbnails/P-109.png"
+    },
+    {
+      "id": "P-110",
+      "name": "H2_MoistureCondenser_Column",
+      "source_object": "H2_MoistureCondenser_Column",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "stainless_316",
+      "material": "316L Austenitic Stainless Steel",
+      "size_mm": [
+        124.0,
+        131.0,
+        330.0
+      ],
+      "bbox_center_mm": [
+        185.0,
+        -48.5,
+        245.0
+      ],
+      "volume_cm3": 2829.09,
+      "mass_kg": 22.604,
+      "step_file": "P-110_H2_MoistureCondenser_Column.step",
+      "spec": "O96 x 290 mm 316L vertical column w/ 12x O124 fins drying warm wet reactor H2.",
+      "thumbnail": "part_thumbnails/P-110.png"
+    },
+    {
+      "id": "P-111",
+      "name": "DualSource_H2_SelectorBlock",
+      "source_object": "DualSource_H2_SelectorBlock",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "machined_alu",
+      "material": "6061-T6 / 4032-T6 Billet Alu",
+      "size_mm": [
+        64.0,
+        72.0,
+        76.0
+      ],
+      "bbox_center_mm": [
+        185.0,
+        -255.0,
+        261.0
+      ],
+      "volume_cm3": 302.35,
+      "mass_kg": 0.816,
+      "step_file": "P-111_DualSource_H2_SelectorBlock.step",
+      "spec": "64 x 72 x 64 mm 6061-T6 3-way L-port selector (On-Board Reactor vs. External Tank).",
+      "thumbnail": "part_thumbnails/P-111.png"
+    },
+    {
+      "id": "P-112",
+      "name": "External_H2_QuickDisconnect",
+      "source_object": "External_H2_QuickDisconnect",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "anodized_red",
+      "material": "6061-T6 Anodized Alu (Cover/QD)",
+      "size_mm": [
+        32.0,
+        48.0,
+        32.0
+      ],
+      "bbox_center_mm": [
+        185.0,
+        -315.0,
+        255.0
+      ],
+      "volume_cm3": 38.6,
+      "mass_kg": 0.104,
+      "step_file": "P-112_External_H2_QuickDisconnect.step",
+      "spec": "Red SAE J2600 quick-disconnect port for optional 350 bar regulated external H2 tank.",
+      "thumbnail": "part_thumbnails/P-112.png"
+    },
+    {
+      "id": "P-113",
+      "name": "Selector_Manual_Handle",
+      "source_object": "External_H2_QuickDisconnect",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "anodized_red",
+      "material": "6061-T6 Anodized Alu (Cover/QD)",
+      "size_mm": [
+        14.0,
+        46.0,
+        10.0
+      ],
+      "bbox_center_mm": [
+        185.0,
+        -255.0,
+        294.0
+      ],
+      "volume_cm3": 6.44,
+      "mass_kg": 0.017,
+      "step_file": "P-113_Selector_Manual_Handle.step",
+      "spec": "3-way selector valve manual/indexed changeover lever.",
+      "thumbnail": "part_thumbnails/P-113.png"
+    },
+    {
+      "id": "P-114",
+      "name": "H2_DI_Booster_Regulator",
+      "source_object": "H2_DI_Booster_Regulator",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "anodized_green",
+      "material": "6061-T6 / 316L Booster Assy",
+      "size_mm": [
+        105.0,
+        68.0,
+        73.0
+      ],
+      "bbox_center_mm": [
+        179.5,
+        -150.0,
+        257.5
+      ],
+      "volume_cm3": 354.98,
+      "mass_kg": 0.958,
+      "step_file": "P-114_H2_DI_Booster_Regulator.step",
+      "spec": "6 bar -> 15 bar H2 pneumatic/electric booster-regulator feeding DI fuel rails.",
+      "thumbnail": "part_thumbnails/P-114.png"
+    },
+    {
+      "id": "P-115",
+      "name": "H2_15bar_Buffer_Accumulator",
+      "source_object": "H2_15bar_Buffer_Accumulator",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "stainless_316",
+      "material": "316L Austenitic Stainless Steel",
+      "size_mm": [
+        108.0,
+        108.0,
+        303.0
+      ],
+      "bbox_center_mm": [
+        42.0,
+        -245.0,
+        231.5
+      ],
+      "volume_cm3": 2865.69,
+      "mass_kg": 22.897,
+      "step_file": "P-115_H2_15bar_Buffer_Accumulator.step",
+      "spec": "Rev 2.0 1.5 L 316L dome accumulator preventing transient sag (<2.2 bar) on step loads.",
+      "thumbnail": "part_thumbnails/P-115.png"
+    },
+    {
+      "id": "P-116",
+      "name": "Clean_WaterMist_2L_Tank",
+      "source_object": "Clean_WaterMist_2L_Tank",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "acrylic_clear",
+      "material": "Borosilicate Glass / Polycarb",
+      "size_mm": [
+        110.0,
+        96.0,
+        175.0
+      ],
+      "bbox_center_mm": [
+        285.0,
+        -335.0,
+        167.5
+      ],
+      "volume_cm3": 514.42,
+      "mass_kg": 0.612,
+      "step_file": "P-116_Clean_WaterMist_2L_Tank.step",
+      "spec": "Rev 2.0 isolated 2.0 L distilled water-mist reservoir (0.0 g NaCl into mist injectors).",
+      "thumbnail": "part_thumbnails/P-116.png"
+    },
+    {
+      "id": "P-117",
+      "name": "Clean_WaterMist_Liquid",
+      "source_object": "Clean_WaterMist_Liquid",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "water_blue",
+      "material": "Process Distilled / Feed Water",
+      "size_mm": [
+        94.0,
+        80.0,
+        128.0
+      ],
+      "bbox_center_mm": [
+        285.0,
+        -335.0,
+        152.0
+      ],
+      "volume_cm3": 962.56,
+      "mass_kg": 0.963,
+      "step_file": "P-117_Clean_WaterMist_Liquid.step",
+      "spec": "Ultra-pure distilled exhaust-condensate water reserve supplying 8 bar mist rails.",
+      "thumbnail": "part_thumbnails/P-117.png"
+    },
+    {
+      "id": "P-118",
+      "name": "Clean_WaterMist_Cap",
+      "source_object": "Clean_WaterMist_Cap",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "anodized_blue",
+      "material": "6061-T6 Anodized Alu (Mist/H2O)",
+      "size_mm": [
+        44.0,
+        44.0,
+        14.0
+      ],
+      "bbox_center_mm": [
+        285.0,
+        -335.0,
+        262.0
+      ],
+      "volume_cm3": 21.29,
+      "mass_kg": 0.057,
+      "step_file": "P-118_Clean_WaterMist_Cap.step",
+      "spec": "Anodized sealed cap protecting clean water-mist circuit from contamination.",
+      "thumbnail": "part_thumbnails/P-118.png"
+    },
+    {
+      "id": "P-119",
+      "name": "Exhaust_Header_Cyl1_Crossover",
+      "source_object": "Exhaust_Headers_Muffler_SS",
+      "subassembly": "_07_Exhaust_And_Piping_Manifolds",
+      "material_key": "exhaust_ss",
+      "material": "304L / 316L Heat-Resistant SS",
+      "size_mm": [
+        375.4,
+        500.0,
+        104.7
+      ],
+      "bbox_center_mm": [
+        -137.2,
+        -27.0,
+        129.7
+      ],
+      "volume_cm3": 735.24,
+      "mass_kg": 5.808,
+      "step_file": "P-119_Exhaust_Header_Cyl1_Crossover.step",
+      "spec": "O34 mm 304/316L right-bank Cyl 1 primary & under-sump crossover to rear collector.",
+      "thumbnail": "part_thumbnails/P-119.png"
+    },
+    {
+      "id": "P-120",
+      "name": "Exhaust_Header_Cyl2_Stub",
+      "source_object": "Exhaust_Headers_Muffler_SS",
+      "subassembly": "_07_Exhaust_And_Piping_Manifolds",
+      "material_key": "exhaust_ss",
+      "material": "304L / 316L Heat-Resistant SS",
+      "size_mm": [
+        34.0,
+        60.4,
+        102.4
+      ],
+      "bbox_center_mm": [
+        -155.0,
+        -250.2,
+        130.8
+      ],
+      "volume_cm3": 101.41,
+      "mass_kg": 0.801,
+      "step_file": "P-120_Exhaust_Header_Cyl2_Stub.step",
+      "spec": "O34 mm 304/316L Cyl 2 primary joining right-bank exhaust collector.",
+      "thumbnail": "part_thumbnails/P-120.png"
+    },
+    {
+      "id": "P-121",
+      "name": "Exhaust_Header_Cyl3_Collector",
+      "source_object": "Exhaust_Headers_Muffler_SS",
+      "subassembly": "_07_Exhaust_And_Piping_Manifolds",
+      "material_key": "exhaust_ss",
+      "material": "304L / 316L Heat-Resistant SS",
+      "size_mm": [
+        300.4,
+        34.0,
+        74.9
+      ],
+      "bbox_center_mm": [
+        -125.7,
+        260.0,
+        144.6
+      ],
+      "volume_cm3": 289.5,
+      "mass_kg": 2.287,
+      "step_file": "P-121_Exhaust_Header_Cyl3_Collector.step",
+      "spec": "O34 mm 304/316L left-bank Cyl 3 primary & rear collector to muffler.",
+      "thumbnail": "part_thumbnails/P-121.png"
+    },
+    {
+      "id": "P-122",
+      "name": "Exhaust_Header_Cyl4_Stub",
+      "source_object": "Exhaust_Headers_Muffler_SS",
+      "subassembly": "_07_Exhaust_And_Piping_Manifolds",
+      "material_key": "exhaust_ss",
+      "material": "304L / 316L Heat-Resistant SS",
+      "size_mm": [
+        80.5,
+        34.0,
+        74.5
+      ],
+      "bbox_center_mm": [
+        -85.3,
+        260.0,
+        144.7
+      ],
+      "volume_cm3": 93.37,
+      "mass_kg": 0.738,
+      "step_file": "P-122_Exhaust_Header_Cyl4_Stub.step",
+      "spec": "O34 mm 304/316L Cyl 4 primary merging into left exhaust collector.",
+      "thumbnail": "part_thumbnails/P-122.png"
+    },
+    {
+      "id": "P-123",
+      "name": "Exhaust_Muffler_316L",
+      "source_object": "Exhaust_Headers_Muffler_SS",
+      "subassembly": "_07_Exhaust_And_Piping_Manifolds",
+      "material_key": "exhaust_ss",
+      "material": "304L / 316L Heat-Resistant SS",
+      "size_mm": [
+        92.0,
+        170.0,
+        92.0
+      ],
+      "bbox_center_mm": [
+        22.0,
+        270.0,
+        138.0
+      ],
+      "volume_cm3": 1130.09,
+      "mass_kg": 8.928,
+      "step_file": "P-123_Exhaust_Muffler_316L.step",
+      "spec": "O92 x 170 mm 316L stainless acoustic absorption muffler.",
+      "thumbnail": "part_thumbnails/P-123.png"
+    },
+    {
+      "id": "P-124",
+      "name": "Exhaust_Tailpipe_SS",
+      "source_object": "Exhaust_Headers_Muffler_SS",
+      "subassembly": "_07_Exhaust_And_Piping_Manifolds",
+      "material_key": "exhaust_ss",
+      "material": "304L / 316L Heat-Resistant SS",
+      "size_mm": [
+        135.5,
+        66.2,
+        78.4
+      ],
+      "bbox_center_mm": [
+        89.8,
+        327.1,
+        156.0
+      ],
+      "volume_cm3": 179.71,
+      "mass_kg": 1.42,
+      "step_file": "P-124_Exhaust_Tailpipe_SS.step",
+      "spec": "O38 mm OD rear exhaust duct passing through bulkhead grommet to condenser.",
+      "thumbnail": "part_thumbnails/P-124.png"
+    },
+    {
+      "id": "P-125",
+      "name": "Turbo_Exhaust_UpPipe",
+      "source_object": "Exhaust_Headers_Muffler_SS",
+      "subassembly": "_07_Exhaust_And_Piping_Manifolds",
+      "material_key": "exhaust_ss",
+      "material": "304L / 316L Heat-Resistant SS",
+      "size_mm": [
+        159.3,
+        173.6,
+        227.3
+      ],
+      "bbox_center_mm": [
+        -334.6,
+        192.5,
+        222.4
+      ],
+      "volume_cm3": 363.6,
+      "mass_kg": 2.872,
+      "step_file": "P-125_Turbo_Exhaust_UpPipe.step",
+      "spec": "O32 mm OD 316L insulated up-pipe feeding turbocharger hot turbine.",
+      "thumbnail": "part_thumbnails/P-125.png"
+    },
+    {
+      "id": "P-126",
+      "name": "Cooled_EGR_TakeoffLine",
+      "source_object": "Exhaust_Headers_Muffler_SS",
+      "subassembly": "_07_Exhaust_And_Piping_Manifolds",
+      "material_key": "exhaust_ss",
+      "material": "304L / 316L Heat-Resistant SS",
+      "size_mm": [
+        82.0,
+        119.9,
+        288.0
+      ],
+      "bbox_center_mm": [
+        -4.0,
+        180.0,
+        319.0
+      ],
+      "volume_cm3": 185.21,
+      "mass_kg": 1.463,
+      "step_file": "P-126_Cooled_EGR_TakeoffLine.step",
+      "spec": "O24 mm OD EGR tap line feeding 15% exhaust up to heat exchanger (Z=448).",
+      "thumbnail": "part_thumbnails/P-126.png"
+    },
+    {
+      "id": "P-127",
+      "name": "Exhaust_WaterRecovery_Condenser",
+      "source_object": "Exhaust_Headers_Muffler_SS",
+      "subassembly": "_07_Exhaust_And_Piping_Manifolds",
+      "material_key": "exhaust_ss",
+      "material": "304L / 316L Heat-Resistant SS",
+      "size_mm": [
+        130.0,
+        106.0,
+        223.0
+      ],
+      "bbox_center_mm": [
+        195.0,
+        310.0,
+        197.5
+      ],
+      "volume_cm3": 2510.39,
+      "mass_kg": 19.832,
+      "step_file": "P-127_Exhaust_WaterRecovery_Condenser.step",
+      "spec": "Rev 2.0 finned exhaust steam condenser recovering ~9.5 L/hr distilled H2O.",
+      "thumbnail": "part_thumbnails/P-127.png"
+    },
+    {
+      "id": "P-128",
+      "name": "H2_Tube_Reactor_To_Condenser",
+      "source_object": "H2_Stainless_SupplyPiping",
+      "subassembly": "_07_Exhaust_And_Piping_Manifolds",
+      "material_key": "stainless_316",
+      "material": "316L Austenitic Stainless Steel",
+      "size_mm": [
+        154.1,
+        214.1,
+        134.0
+      ],
+      "bbox_center_mm": [
+        250.0,
+        50.0,
+        463.0
+      ],
+      "volume_cm3": 117.04,
+      "mass_kg": 0.935,
+      "step_file": "P-128_H2_Tube_Reactor_To_Condenser.step",
+      "spec": "O18 mm 316L arch routing wet reactor H2 above PRV gauge into condenser top.",
+      "thumbnail": "part_thumbnails/P-128.png"
+    },
+    {
+      "id": "P-129",
+      "name": "H2_Tube_Condenser_To_Selector",
+      "source_object": "H2_Stainless_SupplyPiping",
+      "subassembly": "_07_Exhaust_And_Piping_Manifolds",
+      "material_key": "stainless_316",
+      "material": "316L Austenitic Stainless Steel",
+      "size_mm": [
+        17.0,
+        156.3,
+        69.3
+      ],
+      "bbox_center_mm": [
+        185.0,
+        -188.2,
+        321.7
+      ],
+      "volume_cm3": 43.54,
+      "mass_kg": 0.348,
+      "step_file": "P-129_H2_Tube_Condenser_To_Selector.step",
+      "spec": "O17 mm 316L dry H2 line from moisture condenser into 3-way selector block.",
+      "thumbnail": "part_thumbnails/P-129.png"
+    },
+    {
+      "id": "P-130",
+      "name": "H2_Tube_Selector_To_Booster",
+      "source_object": "H2_Stainless_SupplyPiping",
+      "subassembly": "_07_Exhaust_And_Piping_Manifolds",
+      "material_key": "stainless_316",
+      "material": "316L Austenitic Stainless Steel",
+      "size_mm": [
+        98.3,
+        92.7,
+        17.0
+      ],
+      "bbox_center_mm": [
+        234.2,
+        -185.0,
+        255.0
+      ],
+      "volume_cm3": 40.56,
+      "mass_kg": 0.324,
+      "step_file": "P-130_H2_Tube_Selector_To_Booster.step",
+      "spec": "O17 mm 316L feed line from 3-way selector into DI booster inlet.",
+      "thumbnail": "part_thumbnails/P-130.png"
+    },
+    {
+      "id": "P-131",
+      "name": "H2_Tube_Booster_To_Buffer",
+      "source_object": "H2_Stainless_SupplyPiping",
+      "subassembly": "_07_Exhaust_And_Piping_Manifolds",
+      "material_key": "stainless_316",
+      "material": "316L Austenitic Stainless Steel",
+      "size_mm": [
+        98.9,
+        162.8,
+        102.9
+      ],
+      "bbox_center_mm": [
+        103.4,
+        -174.5,
+        327.4
+      ],
+      "volume_cm3": 73.32,
+      "mass_kg": 0.586,
+      "step_file": "P-131_H2_Tube_Booster_To_Buffer.step",
+      "spec": "O17 mm 316L high-pressure feed crossing thermal bulkhead to buffer top apex.",
+      "thumbnail": "part_thumbnails/P-131.png"
+    },
+    {
+      "id": "P-132",
+      "name": "H2_Tube_Buffer_To_Arrestor",
+      "source_object": "H2_Stainless_SupplyPiping",
+      "subassembly": "_07_Exhaust_And_Piping_Manifolds",
+      "material_key": "stainless_316",
+      "material": "316L Austenitic Stainless Steel",
+      "size_mm": [
+        84.0,
+        147.0,
+        88.0
+      ],
+      "bbox_center_mm": [
+        73.0,
+        -182.5,
+        422.0
+      ],
+      "volume_cm3": 60.3,
+      "mass_kg": 0.482,
+      "step_file": "P-132_H2_Tube_Buffer_To_Arrestor.step",
+      "spec": "O17 mm 316L line from 15 bar buffer accumulator into flame arrestor #1.",
+      "thumbnail": "part_thumbnails/P-132.png"
+    },
+    {
+      "id": "P-133",
+      "name": "H2_Tube_Arrestor_To_MeyerValve",
+      "source_object": "H2_Stainless_SupplyPiping",
+      "subassembly": "_07_Exhaust_And_Piping_Manifolds",
+      "material_key": "stainless_316",
+      "material": "316L Austenitic Stainless Steel",
+      "size_mm": [
+        32.0,
+        17.0,
+        17.0
+      ],
+      "bbox_center_mm": [
+        -4.0,
+        -120.0,
+        455.0
+      ],
+      "volume_cm3": 7.26,
+      "mass_kg": 0.058,
+      "step_file": "P-133_H2_Tube_Arrestor_To_MeyerValve.step",
+      "spec": "O17 mm 316L coupling tube from flame arrestor #1 to Meyer linear valve.",
+      "thumbnail": "part_thumbnails/P-133.png"
+    },
+    {
+      "id": "P-134",
+      "name": "H2_Tube_MeyerValve_To_Plenum",
+      "source_object": "H2_Stainless_SupplyPiping",
+      "subassembly": "_07_Exhaust_And_Piping_Manifolds",
+      "material_key": "stainless_316",
+      "material": "316L Austenitic Stainless Steel",
+      "size_mm": [
+        90.7,
+        93.7,
+        62.4
+      ],
+      "bbox_center_mm": [
+        -169.4,
+        -82.9,
+        476.5
+      ],
+      "volume_cm3": 33.8,
+      "mass_kg": 0.27,
+      "step_file": "P-134_H2_Tube_MeyerValve_To_Plenum.step",
+      "spec": "O15 mm 316L metered pilot/trim line into upper-trap mixing plenum dome.",
+      "thumbnail": "part_thumbnails/P-134.png"
+    },
+    {
+      "id": "P-135",
+      "name": "H2_Tube_DI_Distribution_Riser",
+      "source_object": "H2_Stainless_SupplyPiping",
+      "subassembly": "_07_Exhaust_And_Piping_Manifolds",
+      "material_key": "stainless_316",
+      "material": "316L Austenitic Stainless Steel",
+      "size_mm": [
+        14.0,
+        155.4,
+        73.4
+      ],
+      "bbox_center_mm": [
+        -110.0,
+        -197.7,
+        400.7
+      ],
+      "volume_cm3": 30.87,
+      "mass_kg": 0.247,
+      "step_file": "P-135_H2_Tube_DI_Distribution_Riser.step",
+      "spec": "O14 mm 316L high-pressure distribution feed to right-bank DI fuel rail.",
+      "thumbnail": "part_thumbnails/P-135.png"
+    },
+    {
+      "id": "P-136",
+      "name": "H2_Tube_LeftRail_Crossover",
+      "source_object": "H2_Stainless_SupplyPiping",
+      "subassembly": "_07_Exhaust_And_Piping_Manifolds",
+      "material_key": "stainless_316",
+      "material": "316L Austenitic Stainless Steel",
+      "size_mm": [
+        46.3,
+        550.6,
+        35.3
+      ],
+      "bbox_center_mm": [
+        -78.8,
+        0.0,
+        383.7
+      ],
+      "volume_cm3": 88.82,
+      "mass_kg": 0.71,
+      "step_file": "P-136_H2_Tube_LeftRail_Crossover.step",
+      "spec": "O14 mm 316L overhead H2 rail bridge linking right & left DI rails.",
+      "thumbnail": "part_thumbnails/P-136.png"
+    },
+    {
+      "id": "P-137",
+      "name": "H2_Reactor_Outlet_Gland",
+      "source_object": "H2_Stainless_SupplyPiping",
+      "subassembly": "_07_Exhaust_And_Piping_Manifolds",
+      "material_key": "stainless_316",
+      "material": "316L Austenitic Stainless Steel",
+      "size_mm": [
+        28.0,
+        28.0,
+        16.0
+      ],
+      "bbox_center_mm": [
+        315.0,
+        145.0,
+        464.0
+      ],
+      "volume_cm3": 9.85,
+      "mass_kg": 0.079,
+      "step_file": "P-137_H2_Reactor_Outlet_Gland.step",
+      "spec": "O28 mm 316L compression outlet gland on reactor dome apex (Z=456..472 mm).",
+      "thumbnail": "part_thumbnails/P-137.png"
+    },
+    {
+      "id": "P-138",
+      "name": "H2_DI_Splitter_Tee_Block",
+      "source_object": "H2_Stainless_SupplyPiping",
+      "subassembly": "_07_Exhaust_And_Piping_Manifolds",
+      "material_key": "stainless_316",
+      "material": "316L Austenitic Stainless Steel",
+      "size_mm": [
+        28.0,
+        28.0,
+        28.0
+      ],
+      "bbox_center_mm": [
+        -110.0,
+        -266.0,
+        392.0
+      ],
+      "volume_cm3": 21.95,
+      "mass_kg": 0.175,
+      "step_file": "P-138_H2_DI_Splitter_Tee_Block.step",
+      "spec": "28x28x28 mm 316L high-pressure distribution tee splitting H2 to right & left rails.",
+      "thumbnail": "part_thumbnails/P-138.png"
+    },
+    {
+      "id": "P-139",
+      "name": "Water_Tube_Tank_To_Filter",
+      "source_object": "Water_And_WaterMist_Piping",
+      "subassembly": "_07_Exhaust_And_Piping_Manifolds",
+      "material_key": "anodized_blue",
+      "material": "6061-T6 Anodized Alu (Mist/H2O)",
+      "size_mm": [
+        55.0,
+        14.0,
+        14.0
+      ],
+      "bbox_center_mm": [
+        347.5,
+        -235.0,
+        118.0
+      ],
+      "volume_cm3": 8.47,
+      "mass_kg": 0.023,
+      "step_file": "P-139_Water_Tube_Tank_To_Filter.step",
+      "spec": "O14 mm suction line from 14 L Any-Water tank to 50 um particulate bowl.",
+      "thumbnail": "part_thumbnails/P-139.png"
+    },
+    {
+      "id": "P-140",
+      "name": "Water_Tube_Filter_To_Pump",
+      "source_object": "Water_And_WaterMist_Piping",
+      "subassembly": "_07_Exhaust_And_Piping_Manifolds",
+      "material_key": "anodized_blue",
+      "material": "6061-T6 Anodized Alu (Mist/H2O)",
+      "size_mm": [
+        85.2,
+        117.2,
+        84.6
+      ],
+      "bbox_center_mm": [
+        286.0,
+        -185.0,
+        192.3
+      ],
+      "volume_cm3": 34.45,
+      "mass_kg": 0.093,
+      "step_file": "P-140_Water_Tube_Filter_To_Pump.step",
+      "spec": "O13 mm overhead filtered line into diaphragm pump head (clears motor).",
+      "thumbnail": "part_thumbnails/P-140.png"
+    },
+    {
+      "id": "P-141",
+      "name": "Water_Tube_Pump_To_Reactor",
+      "source_object": "Water_And_WaterMist_Piping",
+      "subassembly": "_07_Exhaust_And_Piping_Manifolds",
+      "material_key": "anodized_blue",
+      "material": "6061-T6 Anodized Alu (Mist/H2O)",
+      "size_mm": [
+        87.0,
+        259.5,
+        260.0
+      ],
+      "bbox_center_mm": [
+        217.0,
+        23.8,
+        243.5
+      ],
+      "volume_cm3": 73.68,
+      "mass_kg": 0.199,
+      "step_file": "P-141_Water_Tube_Pump_To_Reactor.step",
+      "spec": "O13 mm orthogonal dosing feed around condenser into reactor inlet gland.",
+      "thumbnail": "part_thumbnails/P-141.png"
+    },
+    {
+      "id": "P-142",
+      "name": "Water_Tube_Condenser_To_MistTank",
+      "source_object": "Water_And_WaterMist_Piping",
+      "subassembly": "_07_Exhaust_And_Piping_Manifolds",
+      "material_key": "anodized_blue",
+      "material": "6061-T6 Anodized Alu (Mist/H2O)",
+      "size_mm": [
+        325.4,
+        669.9,
+        11.0
+      ],
+      "bbox_center_mm": [
+        416.7,
+        -17.5,
+        96.0
+      ],
+      "volume_cm3": 113.05,
+      "mass_kg": 0.305,
+      "step_file": "P-142_Water_Tube_Condenser_To_MistTank.step",
+      "spec": "O11 mm flush distilled condensate drain along deck perimeter to 2 L tank.",
+      "thumbnail": "part_thumbnails/P-142.png"
+    },
+    {
+      "id": "P-143",
+      "name": "Water_Tube_MistTank_To_RightRail",
+      "source_object": "Water_And_WaterMist_Piping",
+      "subassembly": "_07_Exhaust_And_Piping_Manifolds",
+      "material_key": "anodized_blue",
+      "material": "6061-T6 Anodized Alu (Mist/H2O)",
+      "size_mm": [
+        348.9,
+        91.7,
+        248.7
+      ],
+      "bbox_center_mm": [
+        61.6,
+        -324.0,
+        261.5
+      ],
+      "volume_cm3": 75.03,
+      "mass_kg": 0.203,
+      "step_file": "P-143_Water_Tube_MistTank_To_RightRail.step",
+      "spec": "O12 mm isolated clean mist feed thru bulkhead grommet to right DI mist tee.",
+      "thumbnail": "part_thumbnails/P-143.png"
+    },
+    {
+      "id": "P-144",
+      "name": "Water_Tube_LeftMist_Crossover",
+      "source_object": "Water_And_WaterMist_Piping",
+      "subassembly": "_07_Exhaust_And_Piping_Manifolds",
+      "material_key": "anodized_blue",
+      "material": "6061-T6 Anodized Alu (Mist/H2O)",
+      "size_mm": [
+        73.8,
+        587.6,
+        33.8
+      ],
+      "bbox_center_mm": [
+        -59.1,
+        0.0,
+        368.9
+      ],
+      "volume_cm3": 76.73,
+      "mass_kg": 0.207,
+      "step_file": "P-144_Water_Tube_LeftMist_Crossover.step",
+      "spec": "O12 mm overhead mist crossover at Z=376 mm to left-bank DI mist tee.",
+      "thumbnail": "part_thumbnails/P-144.png"
+    },
+    {
+      "id": "P-145",
+      "name": "Water_Tank_Outlet_Gland",
+      "source_object": "Water_And_WaterMist_Piping",
+      "subassembly": "_07_Exhaust_And_Piping_Manifolds",
+      "material_key": "anodized_blue",
+      "material": "6061-T6 Anodized Alu (Mist/H2O)",
+      "size_mm": [
+        12.0,
+        22.0,
+        22.0
+      ],
+      "bbox_center_mm": [
+        376.0,
+        -235.0,
+        118.0
+      ],
+      "volume_cm3": 4.56,
+      "mass_kg": 0.012,
+      "step_file": "P-145_Water_Tank_Outlet_Gland.step",
+      "spec": "O22 mm anodized bulkhead tank fitting on 14 L raw Any-Water suction port.",
+      "thumbnail": "part_thumbnails/P-145.png"
+    },
+    {
+      "id": "P-146",
+      "name": "Reactor_Water_Inlet_Gland",
+      "source_object": "Water_And_WaterMist_Piping",
+      "subassembly": "_07_Exhaust_And_Piping_Manifolds",
+      "material_key": "anodized_blue",
+      "material": "6061-T6 Anodized Alu (Mist/H2O)",
+      "size_mm": [
+        14.0,
+        22.0,
+        22.0
+      ],
+      "bbox_center_mm": [
+        201.0,
+        145.0,
+        365.0
+      ],
+      "volume_cm3": 5.32,
+      "mass_kg": 0.014,
+      "step_file": "P-146_Reactor_Water_Inlet_Gland.step",
+      "spec": "O22 mm 316L bulkhead feed fitting entering reactor cooling jacket (Z=365 mm).",
+      "thumbnail": "part_thumbnails/P-146.png"
+    },
+    {
+      "id": "P-147",
+      "name": "WaterMist_Splitter_Tee_Block",
+      "source_object": "Water_And_WaterMist_Piping",
+      "subassembly": "_07_Exhaust_And_Piping_Manifolds",
+      "material_key": "anodized_blue",
+      "material": "6061-T6 Anodized Alu (Mist/H2O)",
+      "size_mm": [
+        24.0,
+        24.0,
+        24.0
+      ],
+      "bbox_center_mm": [
+        -105.0,
+        -286.0,
+        378.0
+      ],
+      "volume_cm3": 13.82,
+      "mass_kg": 0.037,
+      "step_file": "P-147_WaterMist_Splitter_Tee_Block.step",
+      "spec": "24x24x24 mm 6061-T6 anodized tee block feeding right & left water-mist rails.",
+      "thumbnail": "part_thumbnails/P-147.png"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "vehicle": {
+    "name": "Toyota Land Cruiser 79 Single-Cab 4x4 Pickup",
+    "mass_kg": 2420.0,
+    "cd": 0.52,
+    "area_m2": 3.15,
+    "crr": 0.015,
+    "rho_air": 1.2,
+    "wheel_r_m": 0.402,
+    "drivetrain_eff": 0.87,
+    "acc_kw": 1.5,
+    "r151f_gears": [
+      4.313,
+      2.33,
+      1.436,
+      1.0,
+      0.838
+    ],
+    "low_range": 2.488
+  },
+  "engines": {
+    "Stock_LC79_1HZ_Diesel": {
+      "label": "Stock 4.2L 1HZ Diesel (96 kW / 285 Nm)",
+      "zero_to_80_s": 11.0,
+      "zero_to_100_s": 17.6,
+      "top_speed_kmh": 125.9,
+      "max_grade_1st_high_pct": 53.0,
+      "max_grade_1st_4low_pct": 120.0
+    },
+    "H2_Rev1_NA_430": {
+      "label": "Rev 1.0 1.6L H2 NA (65 kW / 142 Nm, 4.30:1)",
+      "zero_to_80_s": 19.7,
+      "zero_to_100_s": null,
+      "top_speed_kmh": 99.0,
+      "max_grade_1st_high_pct": 23.1,
+      "max_grade_1st_4low_pct": 72.1
+    },
+    "H2_Rev2_Turbo_488": {
+      "label": "Rev 2.0 1.6L H2 Turbo (88 kW / 205 Nm, 4.88:1)",
+      "zero_to_80_s": 12.6,
+      "zero_to_100_s": 20.2,
+      "top_speed_kmh": 119.4,
+      "max_grade_1st_high_pct": 41.0,
+      "max_grade_1st_4low_pct": 120.0
+    }
+  },
+  "cruise_table": [
+    {
+      "speed_kmh": 40,
+      "engine_power_kw": 7.6,
+      "cartridge_runtime_min": 51.3,
+      "cartridge_range_km": 34.2,
+      "h2_kg_per_100km": 1.46,
+      "ext_10kg_350bar_range_km": 684.0
+    },
+    {
+      "speed_kmh": 50,
+      "engine_power_kw": 10.2,
+      "cartridge_runtime_min": 38.2,
+      "cartridge_range_km": 31.8,
+      "h2_kg_per_100km": 1.57,
+      "ext_10kg_350bar_range_km": 637.0
+    },
+    {
+      "speed_kmh": 60,
+      "engine_power_kw": 13.6,
+      "cartridge_runtime_min": 28.7,
+      "cartridge_range_km": 28.7,
+      "h2_kg_per_100km": 1.74,
+      "ext_10kg_350bar_range_km": 576.0
+    },
+    {
+      "speed_kmh": 70,
+      "engine_power_kw": 17.8,
+      "cartridge_runtime_min": 21.9,
+      "cartridge_range_km": 25.6,
+      "h2_kg_per_100km": 1.95,
+      "ext_10kg_350bar_range_km": 512.0
+    },
+    {
+      "speed_kmh": 80,
+      "engine_power_kw": 23.0,
+      "cartridge_runtime_min": 16.9,
+      "cartridge_range_km": 22.6,
+      "h2_kg_per_100km": 2.21,
+      "ext_10kg_350bar_range_km": 452.0
+    },
+    {
+      "speed_kmh": 90,
+      "engine_power_kw": 29.4,
+      "cartridge_runtime_min": 13.3,
+      "cartridge_range_km": 19.9,
+      "h2_kg_per_100km": 2.51,
+      "ext_10kg_350bar_range_km": 398.0
+    },
+    {
+      "speed_kmh": 100,
+      "engine_power_kw": 37.1,
+      "cartridge_runtime_min": 10.5,
+      "cartridge_range_km": 17.5,
+      "h2_kg_per_100km": 2.85,
+      "ext_10kg_350bar_range_km": 351.0
+    }
+  ]
+}

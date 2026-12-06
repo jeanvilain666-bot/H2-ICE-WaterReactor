@@ -1,0 +1,2733 @@
+{
+  "units": "mm",
+  "object_count": 101,
+  "objects": [
+    {
+      "name": "XY_Plane",
+      "label": "XY-plane",
+      "subassembly": "Root",
+      "material_key": "cast_alu",
+      "rgb": [
+        0.73,
+        0.76,
+        0.8
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\XY_Plane.obj",
+      "bbox_mm": [
+        -1e+100,
+        -1e+100,
+        0.0,
+        1e+100,
+        1e+100,
+        0.0
+      ],
+      "center_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "facets": 0
+    },
+    {
+      "name": "XZ_Plane",
+      "label": "XZ-plane",
+      "subassembly": "Root",
+      "material_key": "cast_alu",
+      "rgb": [
+        0.73,
+        0.76,
+        0.8
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\XZ_Plane.obj",
+      "bbox_mm": [
+        -1e+100,
+        0.0,
+        -1e+100,
+        1e+100,
+        0.0,
+        1e+100
+      ],
+      "center_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "facets": 0
+    },
+    {
+      "name": "YZ_Plane",
+      "label": "YZ-plane",
+      "subassembly": "Root",
+      "material_key": "cast_alu",
+      "rgb": [
+        0.73,
+        0.76,
+        0.8
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\YZ_Plane.obj",
+      "bbox_mm": [
+        0.0,
+        -1e+100,
+        -1e+100,
+        0.0,
+        1e+100,
+        1e+100
+      ],
+      "center_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "facets": 0
+    },
+    {
+      "name": "Subframe_RubberFeet",
+      "label": "Subframe_RubberFeet",
+      "subassembly": "_01_TestStand_Subframe",
+      "material_key": "rubber",
+      "rgb": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Subframe_RubberFeet.obj",
+      "bbox_mm": [
+        -614.0,
+        -409.0,
+        0.0,
+        614.0,
+        409.0,
+        24.0
+      ],
+      "center_mm": [
+        0.0,
+        0.0,
+        12.0
+      ],
+      "facets": 1368
+    },
+    {
+      "name": "Subframe_SteelChassis",
+      "label": "Subframe_SteelChassis",
+      "subassembly": "_01_TestStand_Subframe",
+      "material_key": "frame_steel",
+      "rgb": [
+        0.2,
+        0.23,
+        0.27
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Subframe_SteelChassis.obj",
+      "bbox_mm": [
+        -620.0,
+        -410.0,
+        24.0,
+        620.0,
+        410.0,
+        74.0
+      ],
+      "center_mm": [
+        0.0,
+        0.0,
+        49.0
+      ],
+      "facets": 132
+    },
+    {
+      "name": "Subframe_EngineDeck",
+      "label": "Subframe_EngineDeck",
+      "subassembly": "_01_TestStand_Subframe",
+      "material_key": "frame_steel",
+      "rgb": [
+        0.2,
+        0.23,
+        0.27
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Subframe_EngineDeck.obj",
+      "bbox_mm": [
+        -580.0,
+        -340.0,
+        74.0,
+        60.0,
+        340.0,
+        80.0
+      ],
+      "center_mm": [
+        -260.0,
+        0.0,
+        77.0
+      ],
+      "facets": 12
+    },
+    {
+      "name": "Subframe_ReactorDeck",
+      "label": "Subframe_ReactorDeck",
+      "subassembly": "_01_TestStand_Subframe",
+      "material_key": "stainless_316",
+      "rgb": [
+        0.78,
+        0.82,
+        0.86
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Subframe_ReactorDeck.obj",
+      "bbox_mm": [
+        149.5,
+        -355.0,
+        74.0,
+        594.5,
+        355.0,
+        80.0
+      ],
+      "center_mm": [
+        372.0,
+        0.0,
+        77.0
+      ],
+      "facets": 12
+    },
+    {
+      "name": "Engine_MountBrackets",
+      "label": "Engine_MountBrackets",
+      "subassembly": "_01_TestStand_Subframe",
+      "material_key": "frame_steel",
+      "rgb": [
+        0.2,
+        0.23,
+        0.27
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Engine_MountBrackets.obj",
+      "bbox_mm": [
+        -353.0,
+        -143.0,
+        80.0,
+        -47.0,
+        143.0,
+        152.0
+      ],
+      "center_mm": [
+        -200.0,
+        0.0,
+        116.0
+      ],
+      "facets": 48
+    },
+    {
+      "name": "Engine_RubberMounts",
+      "label": "Engine_RubberMounts",
+      "subassembly": "_01_TestStand_Subframe",
+      "material_key": "rubber",
+      "rgb": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Engine_RubberMounts.obj",
+      "bbox_mm": [
+        -357.0,
+        -147.0,
+        152.0,
+        -43.0,
+        147.0,
+        174.0
+      ],
+      "center_mm": [
+        -200.0,
+        0.0,
+        163.0
+      ],
+      "facets": 912
+    },
+    {
+      "name": "Thermal_Safety_Bulkhead",
+      "label": "Thermal_Safety_Bulkhead",
+      "subassembly": "_01_TestStand_Subframe",
+      "material_key": "stainless_316",
+      "rgb": [
+        0.78,
+        0.82,
+        0.86
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Thermal_Safety_Bulkhead.obj",
+      "bbox_mm": [
+        108.0,
+        -370.0,
+        80.0,
+        116.0,
+        370.0,
+        370.0
+      ],
+      "center_mm": [
+        112.0,
+        0.0,
+        225.0
+      ],
+      "facets": 720
+    },
+    {
+      "name": "Thermal_Bulkhead_Grommets",
+      "label": "Thermal_Bulkhead_Grommets",
+      "subassembly": "_01_TestStand_Subframe",
+      "material_key": "rubber",
+      "rgb": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Thermal_Bulkhead_Grommets.obj",
+      "bbox_mm": [
+        105.0,
+        -341.5,
+        113.5,
+        119.0,
+        364.5,
+        342.5
+      ],
+      "center_mm": [
+        112.0,
+        11.5,
+        228.0
+      ],
+      "facets": 1392
+    },
+    {
+      "name": "XY_Plane001",
+      "label": "XY-plane001",
+      "subassembly": "Root",
+      "material_key": "cast_alu",
+      "rgb": [
+        0.73,
+        0.76,
+        0.8
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\XY_Plane001.obj",
+      "bbox_mm": [
+        -1e+100,
+        -1e+100,
+        0.0,
+        1e+100,
+        1e+100,
+        0.0
+      ],
+      "center_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "facets": 0
+    },
+    {
+      "name": "XZ_Plane001",
+      "label": "XZ-plane001",
+      "subassembly": "Root",
+      "material_key": "cast_alu",
+      "rgb": [
+        0.73,
+        0.76,
+        0.8
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\XZ_Plane001.obj",
+      "bbox_mm": [
+        -1e+100,
+        0.0,
+        -1e+100,
+        1e+100,
+        0.0,
+        1e+100
+      ],
+      "center_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "facets": 0
+    },
+    {
+      "name": "YZ_Plane001",
+      "label": "YZ-plane001",
+      "subassembly": "Root",
+      "material_key": "cast_alu",
+      "rgb": [
+        0.73,
+        0.76,
+        0.8
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\YZ_Plane001.obj",
+      "bbox_mm": [
+        0.0,
+        -1e+100,
+        -1e+100,
+        0.0,
+        1e+100,
+        1e+100
+      ],
+      "center_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "facets": 0
+    },
+    {
+      "name": "Crankcase_CastAlu",
+      "label": "Crankcase_CastAlu",
+      "subassembly": "_02_Flat4_EngineBlock_And_Crankcase",
+      "material_key": "cast_alu",
+      "rgb": [
+        0.73,
+        0.76,
+        0.8
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Crankcase_CastAlu.obj",
+      "bbox_mm": [
+        -385.0,
+        -142.0,
+        108.0,
+        11.0,
+        142.0,
+        359.84
+      ],
+      "center_mm": [
+        -187.0,
+        0.0,
+        233.92
+      ],
+      "facets": 1782
+    },
+    {
+      "name": "OilSump_FinnedAlu",
+      "label": "OilSump_FinnedAlu",
+      "subassembly": "_02_Flat4_EngineBlock_And_Crankcase",
+      "material_key": "cast_alu",
+      "rgb": [
+        0.73,
+        0.76,
+        0.8
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\OilSump_FinnedAlu.obj",
+      "bbox_mm": [
+        -370.0,
+        -99.0,
+        113.0,
+        -20.0,
+        99.0,
+        168.0
+      ],
+      "center_mm": [
+        -195.0,
+        0.0,
+        140.5
+      ],
+      "facets": 180
+    },
+    {
+      "name": "Cyl1_Barrel_Cutaway",
+      "label": "Cyl1_Barrel_Cutaway",
+      "subassembly": "_02_Flat4_EngineBlock_And_Crankcase",
+      "material_key": "machined_alu",
+      "rgb": [
+        0.84,
+        0.87,
+        0.9
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Cyl1_Barrel_Cutaway.obj",
+      "bbox_mm": [
+        -368.72,
+        -233.0,
+        186.0,
+        -241.0,
+        -105.0,
+        312.86
+      ],
+      "center_mm": [
+        -304.86,
+        -169.0,
+        249.43
+      ],
+      "facets": 3408
+    },
+    {
+      "name": "Cyl1_Cutaway_Highlight",
+      "label": "Cyl1_Cutaway_Highlight",
+      "subassembly": "_02_Flat4_EngineBlock_And_Crankcase",
+      "material_key": "cutaway_red",
+      "rgb": [
+        0.78,
+        0.2,
+        0.18
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Cyl1_Cutaway_Highlight.obj",
+      "bbox_mm": [
+        -293.0,
+        -232.0,
+        294.0,
+        -288.0,
+        -106.0,
+        304.0
+      ],
+      "center_mm": [
+        -290.5,
+        -169.0,
+        299.0
+      ],
+      "facets": 12
+    },
+    {
+      "name": "Cyl2_Barrel",
+      "label": "Cyl2_Barrel",
+      "subassembly": "_02_Flat4_EngineBlock_And_Crankcase",
+      "material_key": "machined_alu",
+      "rgb": [
+        0.84,
+        0.87,
+        0.9
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Cyl2_Barrel.obj",
+      "bbox_mm": [
+        -219.0,
+        -233.0,
+        186.0,
+        -91.0,
+        -105.0,
+        314.0
+      ],
+      "center_mm": [
+        -155.0,
+        -169.0,
+        250.0
+      ],
+      "facets": 4640
+    },
+    {
+      "name": "Cyl3_Barrel",
+      "label": "Cyl3_Barrel",
+      "subassembly": "_02_Flat4_EngineBlock_And_Crankcase",
+      "material_key": "machined_alu",
+      "rgb": [
+        0.84,
+        0.87,
+        0.9
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Cyl3_Barrel.obj",
+      "bbox_mm": [
+        -319.0,
+        105.0,
+        186.0,
+        -191.0,
+        233.0,
+        314.0
+      ],
+      "center_mm": [
+        -255.0,
+        169.0,
+        250.0
+      ],
+      "facets": 4640
+    },
+    {
+      "name": "Cyl4_Barrel",
+      "label": "Cyl4_Barrel",
+      "subassembly": "_02_Flat4_EngineBlock_And_Crankcase",
+      "material_key": "machined_alu",
+      "rgb": [
+        0.84,
+        0.87,
+        0.9
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Cyl4_Barrel.obj",
+      "bbox_mm": [
+        -169.0,
+        105.0,
+        186.0,
+        -41.0,
+        233.0,
+        314.0
+      ],
+      "center_mm": [
+        -105.0,
+        169.0,
+        250.0
+      ],
+      "facets": 4640
+    },
+    {
+      "name": "XY_Plane002",
+      "label": "XY-plane002",
+      "subassembly": "Root",
+      "material_key": "cast_alu",
+      "rgb": [
+        0.73,
+        0.76,
+        0.8
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\XY_Plane002.obj",
+      "bbox_mm": [
+        -1e+100,
+        -1e+100,
+        0.0,
+        1e+100,
+        1e+100,
+        0.0
+      ],
+      "center_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "facets": 0
+    },
+    {
+      "name": "XZ_Plane002",
+      "label": "XZ-plane002",
+      "subassembly": "Root",
+      "material_key": "cast_alu",
+      "rgb": [
+        0.73,
+        0.76,
+        0.8
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\XZ_Plane002.obj",
+      "bbox_mm": [
+        -1e+100,
+        0.0,
+        -1e+100,
+        1e+100,
+        0.0,
+        1e+100
+      ],
+      "center_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "facets": 0
+    },
+    {
+      "name": "YZ_Plane002",
+      "label": "YZ-plane002",
+      "subassembly": "Root",
+      "material_key": "cast_alu",
+      "rgb": [
+        0.73,
+        0.76,
+        0.8
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\YZ_Plane002.obj",
+      "bbox_mm": [
+        0.0,
+        -1e+100,
+        -1e+100,
+        0.0,
+        1e+100,
+        1e+100
+      ],
+      "center_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "facets": 0
+    },
+    {
+      "name": "Crankshaft_ForgedSteel",
+      "label": "Crankshaft_ForgedSteel",
+      "subassembly": "_03_Rotating_Assembly_Crank_Pistons",
+      "material_key": "forged_steel",
+      "rgb": [
+        0.46,
+        0.5,
+        0.56
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Crankshaft_ForgedSteel.obj",
+      "bbox_mm": [
+        -435.0,
+        -60.0,
+        218.0,
+        45.0,
+        60.0,
+        282.0
+      ],
+      "center_mm": [
+        -195.0,
+        0.0,
+        250.0
+      ],
+      "facets": 3060
+    },
+    {
+      "name": "Flywheel_ToothedIron",
+      "label": "Flywheel_ToothedIron",
+      "subassembly": "_03_Rotating_Assembly_Crank_Pistons",
+      "material_key": "flywheel_iron",
+      "rgb": [
+        0.3,
+        0.33,
+        0.37
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Flywheel_ToothedIron.obj",
+      "bbox_mm": [
+        12.0,
+        -135.5,
+        114.5,
+        46.0,
+        135.5,
+        385.5
+      ],
+      "center_mm": [
+        29.0,
+        0.0,
+        250.0
+      ],
+      "facets": 2996
+    },
+    {
+      "name": "Front_CrankPulley",
+      "label": "Front_CrankPulley",
+      "subassembly": "_03_Rotating_Assembly_Crank_Pistons",
+      "material_key": "anodized_blue",
+      "rgb": [
+        0.12,
+        0.48,
+        0.84
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Front_CrankPulley.obj",
+      "bbox_mm": [
+        -432.0,
+        -62.0,
+        188.0,
+        -398.0,
+        62.0,
+        312.0
+      ],
+      "center_mm": [
+        -415.0,
+        0.0,
+        250.0
+      ],
+      "facets": 1636
+    },
+    {
+      "name": "Piston_Cyl1_Cutaway",
+      "label": "Piston_Cyl1_Cutaway",
+      "subassembly": "_03_Rotating_Assembly_Crank_Pistons",
+      "material_key": "machined_alu",
+      "rgb": [
+        0.84,
+        0.87,
+        0.9
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Piston_Cyl1_Cutaway.obj",
+      "bbox_mm": [
+        -347.4,
+        -200.5,
+        207.6,
+        -262.6,
+        -148.5,
+        292.4
+      ],
+      "center_mm": [
+        -305.0,
+        -174.5,
+        250.0
+      ],
+      "facets": 1852
+    },
+    {
+      "name": "PistonRings_Cyl1_Cutaway",
+      "label": "PistonRings_Cyl1_Cutaway",
+      "subassembly": "_03_Rotating_Assembly_Crank_Pistons",
+      "material_key": "brass",
+      "rgb": [
+        0.83,
+        0.65,
+        0.24
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\PistonRings_Cyl1_Cutaway.obj",
+      "bbox_mm": [
+        -347.55,
+        -196.3,
+        207.45,
+        -262.45,
+        -183.5,
+        292.55
+      ],
+      "center_mm": [
+        -305.0,
+        -189.9,
+        250.0
+      ],
+      "facets": 1392
+    },
+    {
+      "name": "ConRod_Cyl1_Cutaway",
+      "label": "ConRod_Cyl1_Cutaway",
+      "subassembly": "_03_Rotating_Assembly_Crank_Pistons",
+      "material_key": "forged_steel",
+      "rgb": [
+        0.46,
+        0.5,
+        0.56
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\ConRod_Cyl1_Cutaway.obj",
+      "bbox_mm": [
+        -317.0,
+        -186.5,
+        220.0,
+        -293.0,
+        -4.5,
+        280.0
+      ],
+      "center_mm": [
+        -305.0,
+        -95.5,
+        250.0
+      ],
+      "facets": 1012
+    },
+    {
+      "name": "Pistons_Cyl234",
+      "label": "Pistons_Cyl234",
+      "subassembly": "_03_Rotating_Assembly_Crank_Pistons",
+      "material_key": "machined_alu",
+      "rgb": [
+        0.84,
+        0.87,
+        0.9
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Pistons_Cyl234.obj",
+      "bbox_mm": [
+        -297.4,
+        -131.5,
+        207.6,
+        -62.6,
+        200.5,
+        292.4
+      ],
+      "center_mm": [
+        -180.0,
+        34.5,
+        250.0
+      ],
+      "facets": 5556
+    },
+    {
+      "name": "ConRods_Cyl234",
+      "label": "ConRods_Cyl234",
+      "subassembly": "_03_Rotating_Assembly_Crank_Pistons",
+      "material_key": "forged_steel",
+      "rgb": [
+        0.46,
+        0.5,
+        0.56
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\ConRods_Cyl234.obj",
+      "bbox_mm": [
+        -267.0,
+        -117.5,
+        220.0,
+        -93.0,
+        186.5,
+        280.0
+      ],
+      "center_mm": [
+        -180.0,
+        34.5,
+        250.0
+      ],
+      "facets": 3036
+    },
+    {
+      "name": "XY_Plane003",
+      "label": "XY-plane003",
+      "subassembly": "Root",
+      "material_key": "cast_alu",
+      "rgb": [
+        0.73,
+        0.76,
+        0.8
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\XY_Plane003.obj",
+      "bbox_mm": [
+        -1e+100,
+        -1e+100,
+        0.0,
+        1e+100,
+        1e+100,
+        0.0
+      ],
+      "center_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "facets": 0
+    },
+    {
+      "name": "XZ_Plane003",
+      "label": "XZ-plane003",
+      "subassembly": "Root",
+      "material_key": "cast_alu",
+      "rgb": [
+        0.73,
+        0.76,
+        0.8
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\XZ_Plane003.obj",
+      "bbox_mm": [
+        -1e+100,
+        0.0,
+        -1e+100,
+        1e+100,
+        0.0,
+        1e+100
+      ],
+      "center_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "facets": 0
+    },
+    {
+      "name": "YZ_Plane003",
+      "label": "YZ-plane003",
+      "subassembly": "Root",
+      "material_key": "cast_alu",
+      "rgb": [
+        0.73,
+        0.76,
+        0.8
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\YZ_Plane003.obj",
+      "bbox_mm": [
+        0.0,
+        -1e+100,
+        -1e+100,
+        0.0,
+        1e+100,
+        1e+100
+      ],
+      "center_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "facets": 0
+    },
+    {
+      "name": "CylinderHead_Right_Cutaway",
+      "label": "CylinderHead_Right_Cutaway",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "cast_alu",
+      "rgb": [
+        0.73,
+        0.76,
+        0.8
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\CylinderHead_Right_Cutaway.obj",
+      "bbox_mm": [
+        -375.0,
+        -305.0,
+        180.0,
+        -85.0,
+        -217.0,
+        320.0
+      ],
+      "center_mm": [
+        -230.0,
+        -261.0,
+        250.0
+      ],
+      "facets": 604
+    },
+    {
+      "name": "ValveCover_Right_Cyl2",
+      "label": "ValveCover_Right_Cyl2",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "anodized_red",
+      "rgb": [
+        0.82,
+        0.16,
+        0.16
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\ValveCover_Right_Cyl2.obj",
+      "bbox_mm": [
+        -232.0,
+        -339.0,
+        188.0,
+        -84.0,
+        -305.0,
+        312.0
+      ],
+      "center_mm": [
+        -158.0,
+        -322.0,
+        250.0
+      ],
+      "facets": 248
+    },
+    {
+      "name": "CylinderHead_Left",
+      "label": "CylinderHead_Left",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "cast_alu",
+      "rgb": [
+        0.73,
+        0.76,
+        0.8
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\CylinderHead_Left.obj",
+      "bbox_mm": [
+        -325.0,
+        233.0,
+        180.0,
+        -35.0,
+        305.0,
+        320.0
+      ],
+      "center_mm": [
+        -180.0,
+        269.0,
+        250.0
+      ],
+      "facets": 92
+    },
+    {
+      "name": "ValveCover_Left",
+      "label": "ValveCover_Left",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "anodized_red",
+      "rgb": [
+        0.82,
+        0.16,
+        0.16
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\ValveCover_Left.obj",
+      "bbox_mm": [
+        -323.0,
+        305.0,
+        188.0,
+        -37.0,
+        339.0,
+        312.0
+      ],
+      "center_mm": [
+        -180.0,
+        322.0,
+        250.0
+      ],
+      "facets": 484
+    },
+    {
+      "name": "IntakeValve_Cyl1",
+      "label": "IntakeValve_Cyl1",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "stainless_316",
+      "rgb": [
+        0.78,
+        0.82,
+        0.86
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\IntakeValve_Cyl1.obj",
+      "bbox_mm": [
+        -291.5,
+        -302.0,
+        245.5,
+        -258.5,
+        -244.0,
+        278.5
+      ],
+      "center_mm": [
+        -275.0,
+        -273.0,
+        262.0
+      ],
+      "facets": 1272
+    },
+    {
+      "name": "ExhaustValve_Cyl1",
+      "label": "ExhaustValve_Cyl1",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "exhaust_ss",
+      "rgb": [
+        0.68,
+        0.63,
+        0.56
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\ExhaustValve_Cyl1.obj",
+      "bbox_mm": [
+        -348.5,
+        -302.0,
+        213.5,
+        -315.5,
+        -244.0,
+        246.5
+      ],
+      "center_mm": [
+        -332.0,
+        -273.0,
+        230.0
+      ],
+      "facets": 1272
+    },
+    {
+      "name": "Direct_H2_Injectors_316L",
+      "label": "Direct_H2_Injectors_316L",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "stainless_316",
+      "rgb": [
+        0.78,
+        0.82,
+        0.86
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Direct_H2_Injectors_316L.obj",
+      "bbox_mm": [
+        -300.0,
+        -275.0,
+        276.0,
+        -82.0,
+        275.0,
+        358.0
+      ],
+      "center_mm": [
+        -191.0,
+        0.0,
+        317.0
+      ],
+      "facets": 1840
+    },
+    {
+      "name": "Direct_WaterMist_Injectors",
+      "label": "Direct_WaterMist_Injectors",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "anodized_blue",
+      "rgb": [
+        0.12,
+        0.48,
+        0.84
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Direct_WaterMist_Injectors.obj",
+      "bbox_mm": [
+        -328.5,
+        -293.5,
+        276.0,
+        -113.5,
+        293.5,
+        348.0
+      ],
+      "center_mm": [
+        -221.0,
+        0.0,
+        312.0
+      ],
+      "facets": 1840
+    },
+    {
+      "name": "ColdRange_SparkPlugs",
+      "label": "ColdRange_SparkPlugs",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "ceramic_white",
+      "rgb": [
+        0.94,
+        0.94,
+        0.92
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\ColdRange_SparkPlugs.obj",
+      "bbox_mm": [
+        -312.5,
+        -339.0,
+        242.5,
+        -97.5,
+        339.0,
+        257.5
+      ],
+      "center_mm": [
+        -205.0,
+        0.0,
+        250.0
+      ],
+      "facets": 1840
+    },
+    {
+      "name": "CoilOnPlug_Packs",
+      "label": "CoilOnPlug_Packs",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "coil_black",
+      "rgb": [
+        0.15,
+        0.16,
+        0.18
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\CoilOnPlug_Packs.obj",
+      "bbox_mm": [
+        -317.0,
+        -357.0,
+        238.0,
+        -93.0,
+        357.0,
+        262.0
+      ],
+      "center_mm": [
+        -205.0,
+        0.0,
+        250.0
+      ],
+      "facets": 48
+    },
+    {
+      "name": "H2_DI_FuelRails_316L",
+      "label": "H2_DI_FuelRails_316L",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "stainless_316",
+      "rgb": [
+        0.78,
+        0.82,
+        0.86
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\H2_DI_FuelRails_316L.obj",
+      "bbox_mm": [
+        -353.0,
+        -280.0,
+        350.0,
+        -37.0,
+        280.0,
+        380.0
+      ],
+      "center_mm": [
+        -195.0,
+        0.0,
+        365.0
+      ],
+      "facets": 1392
+    },
+    {
+      "name": "H2_Rail_PressureSensor",
+      "label": "H2_Rail_PressureSensor",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "stainless_316",
+      "rgb": [
+        0.78,
+        0.82,
+        0.86
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\H2_Rail_PressureSensor.obj",
+      "bbox_mm": [
+        -334.5,
+        -278.5,
+        372.0,
+        -309.5,
+        -253.5,
+        397.0
+      ],
+      "center_mm": [
+        -322.0,
+        -266.0,
+        384.5
+      ],
+      "facets": 456
+    },
+    {
+      "name": "H2_Rail_Sensor_Connector",
+      "label": "H2_Rail_Sensor_Connector",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "coil_black",
+      "rgb": [
+        0.15,
+        0.16,
+        0.18
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\H2_Rail_Sensor_Connector.obj",
+      "bbox_mm": [
+        -330.0,
+        -273.5,
+        397.0,
+        -314.0,
+        -258.5,
+        411.0
+      ],
+      "center_mm": [
+        -322.0,
+        -266.0,
+        404.0
+      ],
+      "facets": 12
+    },
+    {
+      "name": "WaterMist_DI_Rails",
+      "label": "WaterMist_DI_Rails",
+      "subassembly": "_04_CylinderHeads_Valves_DI_Injectors",
+      "material_key": "anodized_blue",
+      "rgb": [
+        0.12,
+        0.48,
+        0.84
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\WaterMist_DI_Rails.obj",
+      "bbox_mm": [
+        -352.0,
+        -297.0,
+        341.5,
+        -38.0,
+        297.0,
+        366.0
+      ],
+      "center_mm": [
+        -195.0,
+        0.0,
+        353.75
+      ],
+      "facets": 1392
+    },
+    {
+      "name": "XY_Plane004",
+      "label": "XY-plane004",
+      "subassembly": "Root",
+      "material_key": "cast_alu",
+      "rgb": [
+        0.73,
+        0.76,
+        0.8
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\XY_Plane004.obj",
+      "bbox_mm": [
+        -1e+100,
+        -1e+100,
+        0.0,
+        1e+100,
+        1e+100,
+        0.0
+      ],
+      "center_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "facets": 0
+    },
+    {
+      "name": "XZ_Plane004",
+      "label": "XZ-plane004",
+      "subassembly": "Root",
+      "material_key": "cast_alu",
+      "rgb": [
+        0.73,
+        0.76,
+        0.8
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\XZ_Plane004.obj",
+      "bbox_mm": [
+        -1e+100,
+        0.0,
+        -1e+100,
+        1e+100,
+        0.0,
+        1e+100
+      ],
+      "center_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "facets": 0
+    },
+    {
+      "name": "YZ_Plane004",
+      "label": "YZ-plane004",
+      "subassembly": "Root",
+      "material_key": "cast_alu",
+      "rgb": [
+        0.73,
+        0.76,
+        0.8
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\YZ_Plane004.obj",
+      "bbox_mm": [
+        0.0,
+        -1e+100,
+        -1e+100,
+        0.0,
+        1e+100,
+        1e+100
+      ],
+      "center_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "facets": 0
+    },
+    {
+      "name": "Meyer_MixingPlenum_Housing",
+      "label": "Meyer_MixingPlenum_Housing",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "machined_alu",
+      "rgb": [
+        0.84,
+        0.87,
+        0.9
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Meyer_MixingPlenum_Housing.obj",
+      "bbox_mm": [
+        -275.0,
+        -70.0,
+        365.0,
+        -135.0,
+        70.0,
+        510.0
+      ],
+      "center_mm": [
+        -205.0,
+        0.0,
+        437.5
+      ],
+      "facets": 684
+    },
+    {
+      "name": "Plenum_PressureReliefValve",
+      "label": "Plenum_PressureReliefValve",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "brass",
+      "rgb": [
+        0.83,
+        0.65,
+        0.24
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Plenum_PressureReliefValve.obj",
+      "bbox_mm": [
+        -195.0,
+        -12.0,
+        510.0,
+        -171.0,
+        12.0,
+        538.0
+      ],
+      "center_mm": [
+        -183.0,
+        0.0,
+        524.0
+      ],
+      "facets": 228
+    },
+    {
+      "name": "Meyer_Plenum_SightCollar",
+      "label": "Meyer_Plenum_SightCollar",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "acrylic_clear",
+      "rgb": [
+        0.82,
+        0.92,
+        0.98
+      ],
+      "transparency": 72,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Meyer_Plenum_SightCollar.obj",
+      "bbox_mm": [
+        -271.0,
+        -66.0,
+        399.0,
+        -139.0,
+        66.0,
+        465.0
+      ],
+      "center_mm": [
+        -205.0,
+        0.0,
+        432.0
+      ],
+      "facets": 760
+    },
+    {
+      "name": "Meyer_UpperTrap_DiffuserCone",
+      "label": "Meyer_UpperTrap_DiffuserCone",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "brass",
+      "rgb": [
+        0.83,
+        0.65,
+        0.24
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Meyer_UpperTrap_DiffuserCone.obj",
+      "bbox_mm": [
+        -249.0,
+        -44.0,
+        424.0,
+        -161.0,
+        44.0,
+        462.0
+      ],
+      "center_mm": [
+        -205.0,
+        0.0,
+        443.0
+      ],
+      "facets": 456
+    },
+    {
+      "name": "Turbo_ChargeAir_Intercooler",
+      "label": "Turbo_ChargeAir_Intercooler",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "machined_alu",
+      "rgb": [
+        0.84,
+        0.87,
+        0.9
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Turbo_ChargeAir_Intercooler.obj",
+      "bbox_mm": [
+        -424.0,
+        -88.0,
+        389.0,
+        -306.0,
+        88.0,
+        481.0
+      ],
+      "center_mm": [
+        -365.0,
+        0.0,
+        435.0
+      ],
+      "facets": 784
+    },
+    {
+      "name": "Turbocharger_Compressor_Assy",
+      "label": "Turbocharger_Compressor_Assy",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "machined_alu",
+      "rgb": [
+        0.84,
+        0.87,
+        0.9
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Turbocharger_Compressor_Assy.obj",
+      "bbox_mm": [
+        -490.0,
+        -25.79,
+        329.0,
+        -418.0,
+        161.0,
+        460.79
+      ],
+      "center_mm": [
+        -454.0,
+        67.6,
+        394.9
+      ],
+      "facets": 4396
+    },
+    {
+      "name": "Turbocharger_Turbine_Hot",
+      "label": "Turbocharger_Turbine_Hot",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "exhaust_ss",
+      "rgb": [
+        0.68,
+        0.63,
+        0.56
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Turbocharger_Turbine_Hot.obj",
+      "bbox_mm": [
+        -446.0,
+        91.0,
+        331.0,
+        -378.0,
+        159.0,
+        399.0
+      ],
+      "center_mm": [
+        -412.0,
+        125.0,
+        365.0
+      ],
+      "facets": 460
+    },
+    {
+      "name": "AirFilter_IntakeCone",
+      "label": "AirFilter_IntakeCone",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "anodized_red",
+      "rgb": [
+        0.82,
+        0.16,
+        0.16
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\AirFilter_IntakeCone.obj",
+      "bbox_mm": [
+        -555.0,
+        81.0,
+        321.0,
+        -481.0,
+        169.0,
+        409.0
+      ],
+      "center_mm": [
+        -518.0,
+        125.0,
+        365.0
+      ],
+      "facets": 588
+    },
+    {
+      "name": "AirIntake_ThrottleBody",
+      "label": "AirIntake_ThrottleBody",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "machined_alu",
+      "rgb": [
+        0.84,
+        0.87,
+        0.9
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\AirIntake_ThrottleBody.obj",
+      "bbox_mm": [
+        -312.0,
+        -32.0,
+        403.0,
+        -272.0,
+        32.0,
+        467.0
+      ],
+      "center_mm": [
+        -292.0,
+        0.0,
+        435.0
+      ],
+      "facets": 228
+    },
+    {
+      "name": "Intake_Runners_Alu",
+      "label": "Intake_Runners_Alu",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "cast_alu",
+      "rgb": [
+        0.73,
+        0.76,
+        0.8
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Intake_Runners_Alu.obj",
+      "bbox_mm": [
+        -326.13,
+        -259.16,
+        304.0,
+        -83.87,
+        259.16,
+        394.97
+      ],
+      "center_mm": [
+        -205.0,
+        0.0,
+        349.48
+      ],
+      "facets": 11352
+    },
+    {
+      "name": "Meyer_LinearValve_Body",
+      "label": "Meyer_LinearValve_Body",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "stainless_316",
+      "rgb": [
+        0.78,
+        0.82,
+        0.86
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Meyer_LinearValve_Body.obj",
+      "bbox_mm": [
+        -134.0,
+        -143.0,
+        423.0,
+        -10.0,
+        -97.0,
+        479.0
+      ],
+      "center_mm": [
+        -72.0,
+        -120.0,
+        451.0
+      ],
+      "facets": 1020
+    },
+    {
+      "name": "Vacuum_Shutoff_Solenoid",
+      "label": "Vacuum_Shutoff_Solenoid",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "coil_black",
+      "rgb": [
+        0.15,
+        0.16,
+        0.18
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Vacuum_Shutoff_Solenoid.obj",
+      "bbox_mm": [
+        -114.0,
+        -140.0,
+        479.0,
+        -74.0,
+        -100.0,
+        525.0
+      ],
+      "center_mm": [
+        -94.0,
+        -120.0,
+        502.0
+      ],
+      "facets": 228
+    },
+    {
+      "name": "LinearValve_TaperedPin_Assy",
+      "label": "LinearValve_TaperedPin_Assy",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "brass",
+      "rgb": [
+        0.83,
+        0.65,
+        0.24
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\LinearValve_TaperedPin_Assy.obj",
+      "bbox_mm": [
+        -140.0,
+        -132.0,
+        443.0,
+        -54.0,
+        -108.0,
+        467.0
+      ],
+      "center_mm": [
+        -97.0,
+        -120.0,
+        455.0
+      ],
+      "facets": 1260
+    },
+    {
+      "name": "H2_FlameArrestor_Housing",
+      "label": "H2_FlameArrestor_Housing",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "stainless_316",
+      "rgb": [
+        0.78,
+        0.82,
+        0.86
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\H2_FlameArrestor_Housing.obj",
+      "bbox_mm": [
+        10.0,
+        -141.0,
+        434.0,
+        78.0,
+        -99.0,
+        476.0
+      ],
+      "center_mm": [
+        44.0,
+        -120.0,
+        455.0
+      ],
+      "facets": 456
+    },
+    {
+      "name": "H2_FlameArrestor_SinteredBronze",
+      "label": "H2_FlameArrestor_SinteredBronze",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "sintered_bronze",
+      "rgb": [
+        0.72,
+        0.48,
+        0.24
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\H2_FlameArrestor_SinteredBronze.obj",
+      "bbox_mm": [
+        26.0,
+        -137.5,
+        437.5,
+        62.0,
+        -102.5,
+        472.5
+      ],
+      "center_mm": [
+        44.0,
+        -120.0,
+        455.0
+      ],
+      "facets": 228
+    },
+    {
+      "name": "Cooled_EGR_HeatExchanger",
+      "label": "Cooled_EGR_HeatExchanger",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "stainless_316",
+      "rgb": [
+        0.78,
+        0.82,
+        0.86
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Cooled_EGR_HeatExchanger.obj",
+      "bbox_mm": [
+        -240.0,
+        93.0,
+        406.0,
+        -40.0,
+        177.0,
+        490.0
+      ],
+      "center_mm": [
+        -140.0,
+        135.0,
+        448.0
+      ],
+      "facets": 3420
+    },
+    {
+      "name": "EGR_FlameArrestor_Bronze",
+      "label": "EGR_FlameArrestor_Bronze",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "sintered_bronze",
+      "rgb": [
+        0.72,
+        0.48,
+        0.24
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\EGR_FlameArrestor_Bronze.obj",
+      "bbox_mm": [
+        -276.0,
+        119.0,
+        432.0,
+        -240.0,
+        151.0,
+        464.0
+      ],
+      "center_mm": [
+        -258.0,
+        135.0,
+        448.0
+      ],
+      "facets": 228
+    },
+    {
+      "name": "EGR_Return_Tube",
+      "label": "EGR_Return_Tube",
+      "subassembly": "_05_Meyer_MixingPlenum_EGR_LinearValve",
+      "material_key": "exhaust_ss",
+      "rgb": [
+        0.68,
+        0.63,
+        0.56
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\EGR_Return_Tube.obj",
+      "bbox_mm": [
+        -325.46,
+        32.54,
+        436.0,
+        -248.0,
+        150.46,
+        460.0
+      ],
+      "center_mm": [
+        -286.73,
+        91.5,
+        448.0
+      ],
+      "facets": 3940
+    },
+    {
+      "name": "XY_Plane005",
+      "label": "XY-plane005",
+      "subassembly": "Root",
+      "material_key": "cast_alu",
+      "rgb": [
+        0.73,
+        0.76,
+        0.8
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\XY_Plane005.obj",
+      "bbox_mm": [
+        -1e+100,
+        -1e+100,
+        0.0,
+        1e+100,
+        1e+100,
+        0.0
+      ],
+      "center_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "facets": 0
+    },
+    {
+      "name": "XZ_Plane005",
+      "label": "XZ-plane005",
+      "subassembly": "Root",
+      "material_key": "cast_alu",
+      "rgb": [
+        0.73,
+        0.76,
+        0.8
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\XZ_Plane005.obj",
+      "bbox_mm": [
+        -1e+100,
+        0.0,
+        -1e+100,
+        1e+100,
+        0.0,
+        1e+100
+      ],
+      "center_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "facets": 0
+    },
+    {
+      "name": "YZ_Plane005",
+      "label": "YZ-plane005",
+      "subassembly": "Root",
+      "material_key": "cast_alu",
+      "rgb": [
+        0.73,
+        0.76,
+        0.8
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\YZ_Plane005.obj",
+      "bbox_mm": [
+        0.0,
+        -1e+100,
+        -1e+100,
+        0.0,
+        1e+100,
+        1e+100
+      ],
+      "center_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "facets": 0
+    },
+    {
+      "name": "AnyWater_Tank_Shell",
+      "label": "AnyWater_Tank_Shell",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "acrylic_clear",
+      "rgb": [
+        0.82,
+        0.92,
+        0.98
+      ],
+      "transparency": 72,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\AnyWater_Tank_Shell.obj",
+      "bbox_mm": [
+        375.0,
+        -325.0,
+        80.0,
+        555.0,
+        -85.0,
+        416.0
+      ],
+      "center_mm": [
+        465.0,
+        -205.0,
+        248.0
+      ],
+      "facets": 488
+    },
+    {
+      "name": "AnyWater_FillCap",
+      "label": "AnyWater_FillCap",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "anodized_blue",
+      "rgb": [
+        0.12,
+        0.48,
+        0.84
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\AnyWater_FillCap.obj",
+      "bbox_mm": [
+        433.0,
+        -237.0,
+        412.0,
+        497.0,
+        -173.0,
+        430.0
+      ],
+      "center_mm": [
+        465.0,
+        -205.0,
+        421.0
+      ],
+      "facets": 228
+    },
+    {
+      "name": "AnyWater_LiquidVolume",
+      "label": "AnyWater_LiquidVolume",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "water_blue",
+      "rgb": [
+        0.16,
+        0.62,
+        0.92
+      ],
+      "transparency": 45,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\AnyWater_LiquidVolume.obj",
+      "bbox_mm": [
+        384.0,
+        -316.0,
+        88.0,
+        546.0,
+        -94.0,
+        320.0
+      ],
+      "center_mm": [
+        465.0,
+        -205.0,
+        204.0
+      ],
+      "facets": 12
+    },
+    {
+      "name": "Water_50um_InlineFilter",
+      "label": "Water_50um_InlineFilter",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "acrylic_clear",
+      "rgb": [
+        0.82,
+        0.92,
+        0.98
+      ],
+      "transparency": 72,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Water_50um_InlineFilter.obj",
+      "bbox_mm": [
+        296.0,
+        -259.0,
+        92.0,
+        344.0,
+        -211.0,
+        188.0
+      ],
+      "center_mm": [
+        320.0,
+        -235.0,
+        140.0
+      ],
+      "facets": 228
+    },
+    {
+      "name": "Water_FilterCap_Pump",
+      "label": "Water_FilterCap_Pump",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "anodized_blue",
+      "rgb": [
+        0.12,
+        0.48,
+        0.84
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Water_FilterCap_Pump.obj",
+      "bbox_mm": [
+        231.0,
+        -263.0,
+        90.0,
+        362.0,
+        -103.0,
+        204.0
+      ],
+      "center_mm": [
+        296.5,
+        -183.0,
+        147.0
+      ],
+      "facets": 468
+    },
+    {
+      "name": "Al_H2O_Reactor_Vessel_316L",
+      "label": "Al_H2O_Reactor_Vessel_316L",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "stainless_316",
+      "rgb": [
+        0.78,
+        0.82,
+        0.86
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Al_H2O_Reactor_Vessel_316L.obj",
+      "bbox_mm": [
+        188.0,
+        18.0,
+        80.0,
+        442.0,
+        272.0,
+        410.0
+      ],
+      "center_mm": [
+        315.0,
+        145.0,
+        245.0
+      ],
+      "facets": 3820
+    },
+    {
+      "name": "AlOH3_Slurry_DrainValve",
+      "label": "AlOH3_Slurry_DrainValve",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "brass",
+      "rgb": [
+        0.83,
+        0.65,
+        0.24
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\AlOH3_Slurry_DrainValve.obj",
+      "bbox_mm": [
+        299.0,
+        129.0,
+        80.0,
+        367.0,
+        161.0,
+        106.0
+      ],
+      "center_mm": [
+        333.0,
+        145.0,
+        93.0
+      ],
+      "facets": 264
+    },
+    {
+      "name": "Reactor_12V_PreHeater",
+      "label": "Reactor_12V_PreHeater",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "anodized_red",
+      "rgb": [
+        0.82,
+        0.16,
+        0.16
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Reactor_12V_PreHeater.obj",
+      "bbox_mm": [
+        299.0,
+        69.0,
+        102.0,
+        331.0,
+        141.0,
+        134.0
+      ],
+      "center_mm": [
+        315.0,
+        105.0,
+        118.0
+      ],
+      "facets": 460
+    },
+    {
+      "name": "Reactor_LiquidCool_Radiator",
+      "label": "Reactor_LiquidCool_Radiator",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "machined_alu",
+      "rgb": [
+        0.84,
+        0.87,
+        0.9
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Reactor_LiquidCool_Radiator.obj",
+      "bbox_mm": [
+        388.32,
+        64.0,
+        93.0,
+        550.0,
+        295.68,
+        365.68
+      ],
+      "center_mm": [
+        469.16,
+        179.84,
+        229.34
+      ],
+      "facets": 11772
+    },
+    {
+      "name": "Reactor_Cooling_FanShroud",
+      "label": "Reactor_Cooling_FanShroud",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "coil_black",
+      "rgb": [
+        0.15,
+        0.16,
+        0.18
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Reactor_Cooling_FanShroud.obj",
+      "bbox_mm": [
+        440.0,
+        77.0,
+        118.0,
+        475.0,
+        253.0,
+        298.0
+      ],
+      "center_mm": [
+        457.5,
+        165.0,
+        208.0
+      ],
+      "facets": 240
+    },
+    {
+      "name": "Reactor_SightWindow_Glass",
+      "label": "Reactor_SightWindow_Glass",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "acrylic_clear",
+      "rgb": [
+        0.82,
+        0.92,
+        0.98
+      ],
+      "transparency": 72,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Reactor_SightWindow_Glass.obj",
+      "bbox_mm": [
+        277.0,
+        38.0,
+        165.0,
+        353.0,
+        46.0,
+        369.0
+      ],
+      "center_mm": [
+        315.0,
+        42.0,
+        267.0
+      ],
+      "facets": 12
+    },
+    {
+      "name": "Al_Pellet_Cartridge_Basket",
+      "label": "Al_Pellet_Cartridge_Basket",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "al_pellets",
+      "rgb": [
+        0.86,
+        0.89,
+        0.93
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Al_Pellet_Cartridge_Basket.obj",
+      "bbox_mm": [
+        239.0,
+        69.0,
+        170.0,
+        391.0,
+        221.0,
+        414.24
+      ],
+      "center_mm": [
+        315.0,
+        145.0,
+        292.12
+      ],
+      "facets": 207396
+    },
+    {
+      "name": "Reactor_TopLid_Assy",
+      "label": "Reactor_TopLid_Assy",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "stainless_316",
+      "rgb": [
+        0.78,
+        0.82,
+        0.86
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Reactor_TopLid_Assy.obj",
+      "bbox_mm": [
+        188.0,
+        18.0,
+        404.0,
+        442.0,
+        272.0,
+        458.0
+      ],
+      "center_mm": [
+        315.0,
+        145.0,
+        431.0
+      ],
+      "facets": 3348
+    },
+    {
+      "name": "Reactor_PRV_And_Gauge",
+      "label": "Reactor_PRV_And_Gauge",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "brass",
+      "rgb": [
+        0.83,
+        0.65,
+        0.24
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Reactor_PRV_And_Gauge.obj",
+      "bbox_mm": [
+        259.0,
+        109.0,
+        446.0,
+        364.0,
+        184.0,
+        510.0
+      ],
+      "center_mm": [
+        311.5,
+        146.5,
+        478.0
+      ],
+      "facets": 684
+    },
+    {
+      "name": "H2_MoistureCondenser_Column",
+      "label": "H2_MoistureCondenser_Column",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "stainless_316",
+      "rgb": [
+        0.78,
+        0.82,
+        0.86
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\H2_MoistureCondenser_Column.obj",
+      "bbox_mm": [
+        123.0,
+        -114.0,
+        80.0,
+        247.0,
+        17.0,
+        410.0
+      ],
+      "center_mm": [
+        185.0,
+        -48.5,
+        245.0
+      ],
+      "facets": 3648
+    },
+    {
+      "name": "DualSource_H2_SelectorBlock",
+      "label": "DualSource_H2_SelectorBlock",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "machined_alu",
+      "rgb": [
+        0.84,
+        0.87,
+        0.9
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\DualSource_H2_SelectorBlock.obj",
+      "bbox_mm": [
+        153.0,
+        -291.0,
+        223.0,
+        217.0,
+        -219.0,
+        299.0
+      ],
+      "center_mm": [
+        185.0,
+        -255.0,
+        261.0
+      ],
+      "facets": 240
+    },
+    {
+      "name": "External_H2_QuickDisconnect",
+      "label": "External_H2_QuickDisconnect",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "anodized_red",
+      "rgb": [
+        0.82,
+        0.16,
+        0.16
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\External_H2_QuickDisconnect.obj",
+      "bbox_mm": [
+        169.0,
+        -339.0,
+        239.0,
+        201.0,
+        -232.0,
+        299.0
+      ],
+      "center_mm": [
+        185.0,
+        -285.5,
+        269.0
+      ],
+      "facets": 240
+    },
+    {
+      "name": "H2_DI_Booster_Regulator",
+      "label": "H2_DI_Booster_Regulator",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "anodized_green",
+      "rgb": [
+        0.14,
+        0.62,
+        0.36
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\H2_DI_Booster_Regulator.obj",
+      "bbox_mm": [
+        127.0,
+        -184.0,
+        221.0,
+        232.0,
+        -116.0,
+        294.0
+      ],
+      "center_mm": [
+        179.5,
+        -150.0,
+        257.5
+      ],
+      "facets": 472
+    },
+    {
+      "name": "H2_15bar_Buffer_Accumulator",
+      "label": "H2_15bar_Buffer_Accumulator",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "stainless_316",
+      "rgb": [
+        0.78,
+        0.82,
+        0.86
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\H2_15bar_Buffer_Accumulator.obj",
+      "bbox_mm": [
+        -12.0,
+        -299.0,
+        80.0,
+        96.0,
+        -191.0,
+        383.0
+      ],
+      "center_mm": [
+        42.0,
+        -245.0,
+        231.5
+      ],
+      "facets": 4048
+    },
+    {
+      "name": "Clean_WaterMist_2L_Tank",
+      "label": "Clean_WaterMist_2L_Tank",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "acrylic_clear",
+      "rgb": [
+        0.82,
+        0.92,
+        0.98
+      ],
+      "transparency": 72,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Clean_WaterMist_2L_Tank.obj",
+      "bbox_mm": [
+        230.0,
+        -383.0,
+        80.0,
+        340.0,
+        -287.0,
+        255.0
+      ],
+      "center_mm": [
+        285.0,
+        -335.0,
+        167.5
+      ],
+      "facets": 24
+    },
+    {
+      "name": "Clean_WaterMist_Liquid",
+      "label": "Clean_WaterMist_Liquid",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "water_blue",
+      "rgb": [
+        0.16,
+        0.62,
+        0.92
+      ],
+      "transparency": 45,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Clean_WaterMist_Liquid.obj",
+      "bbox_mm": [
+        238.0,
+        -375.0,
+        88.0,
+        332.0,
+        -295.0,
+        216.0
+      ],
+      "center_mm": [
+        285.0,
+        -335.0,
+        152.0
+      ],
+      "facets": 12
+    },
+    {
+      "name": "Clean_WaterMist_Cap",
+      "label": "Clean_WaterMist_Cap",
+      "subassembly": "_06_Al_H2O_AnyWater_Reactor_Module",
+      "material_key": "anodized_blue",
+      "rgb": [
+        0.12,
+        0.48,
+        0.84
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Clean_WaterMist_Cap.obj",
+      "bbox_mm": [
+        263.0,
+        -357.0,
+        255.0,
+        307.0,
+        -313.0,
+        269.0
+      ],
+      "center_mm": [
+        285.0,
+        -335.0,
+        262.0
+      ],
+      "facets": 228
+    },
+    {
+      "name": "XY_Plane006",
+      "label": "XY-plane006",
+      "subassembly": "Root",
+      "material_key": "cast_alu",
+      "rgb": [
+        0.73,
+        0.76,
+        0.8
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\XY_Plane006.obj",
+      "bbox_mm": [
+        -1e+100,
+        -1e+100,
+        0.0,
+        1e+100,
+        1e+100,
+        0.0
+      ],
+      "center_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "facets": 0
+    },
+    {
+      "name": "XZ_Plane006",
+      "label": "XZ-plane006",
+      "subassembly": "Root",
+      "material_key": "cast_alu",
+      "rgb": [
+        0.73,
+        0.76,
+        0.8
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\XZ_Plane006.obj",
+      "bbox_mm": [
+        -1e+100,
+        0.0,
+        -1e+100,
+        1e+100,
+        0.0,
+        1e+100
+      ],
+      "center_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "facets": 0
+    },
+    {
+      "name": "YZ_Plane006",
+      "label": "YZ-plane006",
+      "subassembly": "Root",
+      "material_key": "cast_alu",
+      "rgb": [
+        0.73,
+        0.76,
+        0.8
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\YZ_Plane006.obj",
+      "bbox_mm": [
+        0.0,
+        -1e+100,
+        -1e+100,
+        0.0,
+        1e+100,
+        1e+100
+      ],
+      "center_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "facets": 0
+    },
+    {
+      "name": "Exhaust_Headers_Muffler_SS",
+      "label": "Exhaust_Headers_Muffler_SS",
+      "subassembly": "_07_Exhaust_And_Piping_Manifolds",
+      "material_key": "exhaust_ss",
+      "rgb": [
+        0.68,
+        0.63,
+        0.56
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Exhaust_Headers_Muffler_SS.obj",
+      "bbox_mm": [
+        -414.3,
+        -280.38,
+        77.35,
+        260.0,
+        363.0,
+        462.97
+      ],
+      "center_mm": [
+        -77.15,
+        41.31,
+        270.16
+      ],
+      "facets": 25140
+    },
+    {
+      "name": "H2_Stainless_SupplyPiping",
+      "label": "H2_Stainless_SupplyPiping",
+      "subassembly": "_07_Exhaust_And_Piping_Manifolds",
+      "material_key": "stainless_316",
+      "rgb": [
+        0.78,
+        0.82,
+        0.86
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\H2_Stainless_SupplyPiping.obj",
+      "bbox_mm": [
+        -214.72,
+        -280.0,
+        246.5,
+        329.0,
+        275.31,
+        530.05
+      ],
+      "center_mm": [
+        57.14,
+        -2.35,
+        388.27
+      ],
+      "facets": 37556
+    },
+    {
+      "name": "Water_And_WaterMist_Piping",
+      "label": "Water_And_WaterMist_Piping",
+      "subassembly": "_07_Exhaust_And_Piping_Manifolds",
+      "material_key": "anodized_blue",
+      "rgb": [
+        0.12,
+        0.48,
+        0.84
+      ],
+      "transparency": 0,
+      "mesh_file": "d:\\Patented Work\\H2_ICE_WaterReactor\\blender_export\\meshes\\Water_And_WaterMist_Piping.obj",
+      "bbox_mm": [
+        -117.0,
+        -369.85,
+        90.5,
+        579.44,
+        317.44,
+        390.0
+      ],
+      "center_mm": [
+        231.22,
+        -26.21,
+        240.25
+      ],
+      "facets": 37100
+    }
+  ]
+}

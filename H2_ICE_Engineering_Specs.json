@@ -1,0 +1,173 @@
+{
+  "params": {
+    "Bore_mm": 85.5,
+    "Stroke_mm": 69.0,
+    "ConRod_Length_mm": 136.0,
+    "Displacement_cc": 1584.5,
+    "Compression_Ratio": 12.0,
+    "Rated_Power_kW": 88.0,
+    "Rev1_NA_Power_kW": 65.0,
+    "Rated_RPM": 4800.0,
+    "Peak_Torque_Nm": 205.0,
+    "Rev1_NA_Torque_Nm": 142.0,
+    "Turbo_Boost_Bar": 0.6,
+    "Brake_Thermal_Eff": 0.39,
+    "Lambda_LeanBurn": 2.2,
+    "Cooled_EGR_Pct": 15.0,
+    "DI_H2_Rail_Bar": 15.0,
+    "WaterMist_Rail_Bar": 8.0,
+    "Water_to_H2_Mass": 0.2,
+    "Reactor_Press_Bar": 6.0,
+    "Reactor_PRV_Bar": 8.0,
+    "Reactor_OD_mm": 210.0,
+    "Reactor_Wall_mm": 6.0,
+    "Reactor_Cooling_UA_WK": 650.0,
+    "H2_Buffer_Liters": 1.5,
+    "Clean_Mist_Tank_L": 2.0,
+    "Exh_Water_Recovery_Lh": 9.5,
+    "Preheater_Watts": 150.0,
+    "Water_Tank_Liters": 14.0,
+    "Al_Cartridge_kg": 4.5,
+    "H2_Yield_per_kgAl": 0.111,
+    "Cruise_15kW_H2_kg_h": 1.18,
+    "Cruise_15kW_Al_kg_h": 10.6,
+    "Cruise_15kW_H2O_L_h": 21.2,
+    "Crank_Center_Z_mm": 250.0,
+    "Frame_Length_mm": 1240.0,
+    "Frame_Width_mm": 820.0,
+    "Frame_Top_Z_mm": 74.0
+  },
+  "subassemblies": {
+    "_01_TestStand_Subframe": {
+      "parts": 8,
+      "step_bytes": 154438,
+      "X": [
+        -620.0,
+        620.0
+      ],
+      "Y": [
+        -410.0,
+        410.0
+      ],
+      "Z": [
+        0.0,
+        370.0
+      ]
+    },
+    "_02_Flat4_EngineBlock_And_Crankcase": {
+      "parts": 7,
+      "step_bytes": 569792,
+      "X": [
+        -385.0,
+        11.0
+      ],
+      "Y": [
+        -233.0,
+        233.0
+      ],
+      "Z": [
+        108.0,
+        359.8
+      ]
+    },
+    "_03_Rotating_Assembly_Crank_Pistons": {
+      "parts": 8,
+      "step_bytes": 492983,
+      "X": [
+        -435.0,
+        46.0
+      ],
+      "Y": [
+        -200.5,
+        200.5
+      ],
+      "Z": [
+        114.5,
+        385.5
+      ]
+    },
+    "_04_CylinderHeads_Valves_DI_Injectors": {
+      "parts": 14,
+      "step_bytes": 263322,
+      "X": [
+        -375.0,
+        -35.0
+      ],
+      "Y": [
+        -357.0,
+        357.0
+      ],
+      "Z": [
+        180.0,
+        411.0
+      ]
+    },
+    "_05_Meyer_MixingPlenum_EGR_LinearValve": {
+      "parts": 18,
+      "step_bytes": 253052,
+      "X": [
+        -555.0,
+        78.0
+      ],
+      "Y": [
+        -259.2,
+        259.2
+      ],
+      "Z": [
+        304.0,
+        538.0
+      ]
+    },
+    "_06_Al_H2O_AnyWater_Reactor_Module": {
+      "parts": 22,
+      "step_bytes": 1240514,
+      "X": [
+        -12.0,
+        555.0
+      ],
+      "Y": [
+        -383.0,
+        295.7
+      ],
+      "Z": [
+        80.0,
+        510.0
+      ]
+    },
+    "_07_Exhaust_And_Piping_Manifolds": {
+      "parts": 3,
+      "step_bytes": 249399,
+      "X": [
+        -414.3,
+        579.4
+      ],
+      "Y": [
+        -369.9,
+        363.0
+      ],
+      "Z": [
+        77.3,
+        530.0
+      ]
+    }
+  },
+  "overall_bbox_mm": {
+    "X": [
+      -620.0,
+      620.0
+    ],
+    "Y": [
+      -410.0,
+      410.0
+    ],
+    "Z": [
+      0.0,
+      538.0
+    ],
+    "LxWxH_mm": [
+      1240.0,
+      820.0,
+      538.0
+    ]
+  }
+}

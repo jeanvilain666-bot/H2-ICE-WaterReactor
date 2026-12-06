@@ -1,0 +1,17 @@
+{
+  "rev1_baseline": {
+    "A_passive_peak_temp_C": 161.9,
+    "B_min_pressure_65kW_bar": 2.17,
+    "B_prv_vented_g": 9.1,
+    "C_cold_starvation_s": 175,
+    "D_mist_injector_salt_g": 4.82
+  },
+  "rev2_upgraded": {
+    "A_liquid_jacket_peak_temp_C": 97.3,
+    "B_min_pressure_88kW_bar": 4.18,
+    "B_prv_vented_g": 7.6,
+    "C_cold_starvation_s": 0,
+    "D_mist_injector_salt_g": 0.0,
+    "D_tank_water_saved_L": 3.77
+  }
+}
